@@ -8085,6 +8085,65 @@
 <pad name="3" x="0.1000" y="-2.3500" drill="1.0000" diameter="3.6000" shape="long" rot="R180"/>
 <text x="0" y="0" size="1.27" layer="25">&gt;NAME</text>
 </package>
+<package name="CONN-TH_14P-P4.20_DLL-5569-14AW">
+<wire x1="15.3000" y1="-16.2100" x2="15.3000" y2="-3.1700" width="0.2500" layer="21"/>
+<wire x1="14.0700" y1="-3.1700" x2="15.2400" y2="-3.1700" width="0.2500" layer="21"/>
+<wire x1="9.8700" y1="-3.1700" x2="11.1300" y2="-3.1700" width="0.2500" layer="21"/>
+<wire x1="5.6700" y1="-3.1700" x2="6.9300" y2="-3.1700" width="0.2500" layer="21"/>
+<wire x1="1.4700" y1="-3.1700" x2="2.7300" y2="-3.1700" width="0.2500" layer="21"/>
+<wire x1="-2.7300" y1="-3.1700" x2="-1.4700" y2="-3.1700" width="0.2500" layer="21"/>
+<wire x1="-6.9300" y1="-3.1700" x2="-5.6700" y2="-3.1700" width="0.2500" layer="21"/>
+<wire x1="-11.1300" y1="-3.1700" x2="-9.8700" y2="-3.1700" width="0.2500" layer="21"/>
+<wire x1="-15.3000" y1="-16.2100" x2="-15.3000" y2="-3.1700" width="0.2500" layer="21"/>
+<wire x1="-15.3000" y1="-3.1700" x2="-14.0700" y2="-3.1700" width="0.2500" layer="21"/>
+<wire x1="-15.3000" y1="-16.2100" x2="15.3000" y2="-16.2100" width="0.2500" layer="21"/>
+<wire x1="-1.8200" y1="-13.5400" x2="1.7400" y2="-13.5400" width="0.2500" layer="21"/>
+<wire x1="-1.8200" y1="-12.5300" x2="1.7400" y2="-12.5300" width="0.2500" layer="21"/>
+<wire x1="1.7400" y1="-12.5300" x2="1.7400" y2="-16.2100" width="0.2500" layer="21"/>
+<wire x1="1.7400" y1="-16.2100" x2="-1.8200" y2="-16.2100" width="0.2500" layer="21"/>
+<wire x1="-1.8200" y1="-16.2100" x2="-1.8200" y2="-12.5300" width="0.2500" layer="21"/>
+<wire x1="-15.3000" y1="-16.2100" x2="-15.3000" y2="-3.1100" width="0.0500" layer="51"/>
+<wire x1="-15.3000" y1="-3.1100" x2="15.3000" y2="-3.1100" width="0.0500" layer="51"/>
+<wire x1="15.3000" y1="-3.1100" x2="15.3000" y2="-16.2100" width="0.0500" layer="51"/>
+<wire x1="15.3000" y1="-16.2100" x2="-15.3000" y2="-16.2100" width="0.0500" layer="51"/>
+<circle x="-15.3000" y="3.3200" radius="0.0300" width="0.06" layer="21"/>
+<polygon width="0.01" layer="51"><vertex x="-13.1699" y="3.3201"/><vertex x="-12.0299" y="3.3201"/><vertex x="-12.0299" y="2.1801"/><vertex x="-13.1699" y="2.1801"/><vertex x="-13.1699" y="3.3201"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="-13.1699" y="-2.1800"/><vertex x="-12.0299" y="-2.1800"/><vertex x="-12.0299" y="-3.3200"/><vertex x="-13.1699" y="-3.3200"/><vertex x="-13.1699" y="-2.1800"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="-8.9700" y="3.3201"/><vertex x="-7.8300" y="3.3201"/><vertex x="-7.8300" y="2.1801"/><vertex x="-8.9700" y="2.1801"/><vertex x="-8.9700" y="3.3201"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="-8.9700" y="-2.1800"/><vertex x="-7.8300" y="-2.1800"/><vertex x="-7.8300" y="-3.3200"/><vertex x="-8.9700" y="-3.3200"/><vertex x="-8.9700" y="-2.1800"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="-4.7699" y="3.3201"/><vertex x="-3.6299" y="3.3201"/><vertex x="-3.6299" y="2.1801"/><vertex x="-4.7699" y="2.1801"/><vertex x="-4.7699" y="3.3201"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="-4.7699" y="-2.1800"/><vertex x="-3.6299" y="-2.1800"/><vertex x="-3.6299" y="-3.3200"/><vertex x="-4.7699" y="-3.3200"/><vertex x="-4.7699" y="-2.1800"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="-0.5700" y="3.3201"/><vertex x="0.5700" y="3.3201"/><vertex x="0.5700" y="2.1801"/><vertex x="-0.5700" y="2.1801"/><vertex x="-0.5700" y="3.3201"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="-0.5700" y="-2.1800"/><vertex x="0.5700" y="-2.1800"/><vertex x="0.5700" y="-3.3200"/><vertex x="-0.5700" y="-3.3200"/><vertex x="-0.5700" y="-2.1800"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="3.6301" y="3.3201"/><vertex x="4.7701" y="3.3201"/><vertex x="4.7701" y="2.1801"/><vertex x="3.6301" y="2.1801"/><vertex x="3.6301" y="3.3201"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="3.6301" y="-2.1800"/><vertex x="4.7701" y="-2.1800"/><vertex x="4.7701" y="-3.3200"/><vertex x="3.6301" y="-3.3200"/><vertex x="3.6301" y="-2.1800"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="7.8300" y="3.3201"/><vertex x="8.9700" y="3.3201"/><vertex x="8.9700" y="2.1801"/><vertex x="7.8300" y="2.1801"/><vertex x="7.8300" y="3.3201"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="7.8300" y="-2.1800"/><vertex x="8.9700" y="-2.1800"/><vertex x="8.9700" y="-3.3200"/><vertex x="7.8300" y="-3.3200"/><vertex x="7.8300" y="-2.1800"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="12.0299" y="3.3201"/><vertex x="13.1699" y="3.3201"/><vertex x="13.1699" y="2.1801"/><vertex x="12.0299" y="2.1801"/><vertex x="12.0299" y="3.3201"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="12.0299" y="-2.1800"/><vertex x="13.1699" y="-2.1800"/><vertex x="13.1699" y="-3.3200"/><vertex x="12.0299" y="-3.3200"/><vertex x="12.0299" y="-2.1800"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="-0.5700" y="2.3041"/><vertex x="0.5700" y="2.3041"/><vertex x="0.5700" y="-3.3200"/><vertex x="-0.5700" y="-3.3200"/><vertex x="-0.5700" y="2.3041"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="-4.7699" y="2.3041"/><vertex x="-3.6299" y="2.3041"/><vertex x="-3.6299" y="-3.3200"/><vertex x="-4.7699" y="-3.3200"/><vertex x="-4.7699" y="2.3041"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="-8.9700" y="2.3041"/><vertex x="-7.8300" y="2.3041"/><vertex x="-7.8300" y="-3.3200"/><vertex x="-8.9700" y="-3.3200"/><vertex x="-8.9700" y="2.3041"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="-13.1699" y="2.3041"/><vertex x="-12.0299" y="2.3041"/><vertex x="-12.0299" y="-3.3200"/><vertex x="-13.1699" y="-3.3200"/><vertex x="-13.1699" y="2.3041"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="3.6301" y="2.3041"/><vertex x="4.7701" y="2.3041"/><vertex x="4.7701" y="-3.3200"/><vertex x="3.6301" y="-3.3200"/><vertex x="3.6301" y="2.3041"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="7.8300" y="2.3041"/><vertex x="8.9700" y="2.3041"/><vertex x="8.9700" y="-3.3200"/><vertex x="7.8300" y="-3.3200"/><vertex x="7.8300" y="2.3041"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="12.0299" y="2.3041"/><vertex x="13.1699" y="2.3041"/><vertex x="13.1699" y="-3.3200"/><vertex x="12.0299" y="-3.3200"/><vertex x="12.0299" y="2.3041"/></polygon>
+<pad name="14" x="12.6000" y="-2.7500" drill="1.8000" diameter="2.6000" shape="round"/>
+<pad name="13" x="12.6000" y="2.7500" drill="1.8000" diameter="2.6000" shape="round"/>
+<pad name="12" x="8.4000" y="-2.7500" drill="1.8000" diameter="2.6000" shape="round"/>
+<pad name="11" x="8.4000" y="2.7500" drill="1.8000" diameter="2.6000" shape="round"/>
+<pad name="10" x="4.2000" y="-2.7500" drill="1.8000" diameter="2.6000" shape="round"/>
+<pad name="9" x="4.2000" y="2.7500" drill="1.8000" diameter="2.6000" shape="round"/>
+<pad name="8" x="0.0000" y="-2.7500" drill="1.8000" diameter="2.6000" shape="round"/>
+<pad name="7" x="0.0000" y="2.7500" drill="1.8000" diameter="2.6000" shape="round"/>
+<pad name="6" x="-4.2000" y="-2.7500" drill="1.8000" diameter="2.6000" shape="round"/>
+<pad name="5" x="-4.2000" y="2.7500" drill="1.8000" diameter="2.6000" shape="round"/>
+<pad name="4" x="-8.4000" y="-2.7500" drill="1.8000" diameter="2.6000" shape="round"/>
+<pad name="3" x="-8.4000" y="2.7500" drill="1.8000" diameter="2.6000" shape="round"/>
+<pad name="2" x="-12.6000" y="-2.7500" drill="1.8000" diameter="2.6000" shape="round"/>
+<pad name="1" x="-12.6000" y="2.7500" drill="1.8000" diameter="2.6000" shape="square"/>
+<text x="0" y="0" size="1.27" layer="25">&gt;NAME</text>
+</package>
 </packages>
 <symbols>
 <symbol name="AMS1117-3.3_LCSC">
@@ -9974,6 +10033,29 @@
 <pin name="2" x="5.0800" y="-0.0000" length="short" direction="io" rot="R180" visible="both"/>
 <text x="0" y="4.0300" size="1.27" layer="95">&gt;NAME</text>
 <text x="0" y="6.0300" size="1.27" layer="96">&gt;VALUE</text>
+</symbol>
+<symbol name="DLL-5569-14AW_LCSC">
+<wire x1="-5.0800" y1="10.1600" x2="5.0800" y2="10.1600" width="0.2540" layer="94"/>
+<wire x1="5.0800" y1="10.1600" x2="5.0800" y2="-10.1600" width="0.2540" layer="94"/>
+<wire x1="5.0800" y1="-10.1600" x2="-5.0800" y2="-10.1600" width="0.2540" layer="94"/>
+<wire x1="-5.0800" y1="-10.1600" x2="-5.0800" y2="10.1600" width="0.2540" layer="94"/>
+<circle x="-3.8100" y="8.8900" radius="0.3800" width="0.2540" layer="94"/>
+<pin name="1" x="-7.6200" y="7.6200" length="short" direction="io" rot="R0" visible="both"/>
+<pin name="14" x="7.6200" y="-7.6200" length="short" direction="io" rot="R180" visible="both"/>
+<pin name="3" x="-7.6200" y="5.0800" length="short" direction="io" rot="R0" visible="both"/>
+<pin name="12" x="7.6200" y="-5.0800" length="short" direction="io" rot="R180" visible="both"/>
+<pin name="5" x="-7.6200" y="2.5400" length="short" direction="io" rot="R0" visible="both"/>
+<pin name="10" x="7.6200" y="-2.5400" length="short" direction="io" rot="R180" visible="both"/>
+<pin name="7" x="-7.6200" y="-0.0000" length="short" direction="io" rot="R0" visible="both"/>
+<pin name="8" x="7.6200" y="-0.0000" length="short" direction="io" rot="R180" visible="both"/>
+<pin name="9" x="-7.6200" y="-2.5400" length="short" direction="io" rot="R0" visible="both"/>
+<pin name="6" x="7.6200" y="2.5400" length="short" direction="io" rot="R180" visible="both"/>
+<pin name="11" x="-7.6200" y="-5.0800" length="short" direction="io" rot="R0" visible="both"/>
+<pin name="4" x="7.6200" y="5.0800" length="short" direction="io" rot="R180" visible="both"/>
+<pin name="13" x="-7.6200" y="-7.6200" length="short" direction="io" rot="R0" visible="both"/>
+<pin name="2" x="7.6200" y="7.6200" length="short" direction="io" rot="R180" visible="both"/>
+<text x="0" y="12.1600" size="1.27" layer="95">&gt;NAME</text>
+<text x="0" y="14.1600" size="1.27" layer="96">&gt;VALUE</text>
 </symbol>
 </symbols>
 <devicesets>
@@ -13849,6 +13931,61 @@
 <attribute name="TOLERANCE" value="±1%" constant="no"/>
 <attribute name="VOLTAGE_RATING" value="50V" constant="no"/>
 <attribute name="TEMPERATURE_COEFFICIENT" value="NP0" constant="no"/>
+</technology>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="DLL-5569-14AW_LCSC" prefix="U">
+<description>&lt;b&gt;Description:&lt;/b&gt; Connector Header 14 position 4.2mm Pitch 9A Right Angle -35℃~+105℃&lt;br/&gt;&lt;b&gt;Manufacturer:&lt;/b&gt; DLL&lt;br/&gt;&lt;b&gt;MPN:&lt;/b&gt; DLL-5569-14AW&lt;br/&gt;&lt;b&gt;LCSC Part:&lt;/b&gt; C22365660&lt;br/&gt;&lt;b&gt;Category:&lt;/b&gt; Headers, Male Pins&lt;br/&gt;&lt;b&gt;Datasheet:&lt;/b&gt; https://datasheet.lcsc.com/datasheet/pdf/0cdeea283c76abe596cbc0c4acf3f98e.pdf?productCode=C22365660</description>
+<gates>
+<gate name="G$1" symbol="DLL-5569-14AW_LCSC" x="0" y="0"/>
+</gates>
+<devices>
+<device name="" package="CONN-TH_14P-P4.20_DLL-5569-14AW">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="14" pad="14"/>
+<connect gate="G$1" pin="3" pad="3"/>
+<connect gate="G$1" pin="12" pad="12"/>
+<connect gate="G$1" pin="5" pad="5"/>
+<connect gate="G$1" pin="10" pad="10"/>
+<connect gate="G$1" pin="7" pad="7"/>
+<connect gate="G$1" pin="8" pad="8"/>
+<connect gate="G$1" pin="9" pad="9"/>
+<connect gate="G$1" pin="6" pad="6"/>
+<connect gate="G$1" pin="11" pad="11"/>
+<connect gate="G$1" pin="4" pad="4"/>
+<connect gate="G$1" pin="13" pad="13"/>
+<connect gate="G$1" pin="2" pad="2"/>
+</connects>
+<technologies>
+<technology name="">
+<attribute name="LCSC_PART" value="C22365660" constant="no"/>
+<attribute name="MPN" value="DLL-5569-14AW" constant="no"/>
+<attribute name="PARTNO" value="DLL-5569-14AW" constant="no"/>
+<attribute name="MANUFACTURER" value="DLL" constant="no"/>
+<attribute name="DESCRIPTION" value="Connector Header 14 position 4.2mm Pitch 9A Right Angle -35℃~+105℃" constant="no"/>
+<attribute name="CATEGORY" value="Headers, Male Pins" constant="no"/>
+<attribute name="DATASHEET" value="https://datasheet.lcsc.com/datasheet/pdf/0cdeea283c76abe596cbc0c4acf3f98e.pdf?productCode=C22365660" constant="no"/>
+<attribute name="PRICING_50" value="$0.3187/unit @ 50" constant="no"/>
+<attribute name="PRICING_1000" value="$0.2234/unit @ 1000" constant="no"/>
+<attribute name="LCSC_STOCK" value="1137" constant="no"/>
+<attribute name="CONNECTOR_TYPE" value="Right Angle" constant="no"/>
+<attribute name="PITCH" value="4.2mm" constant="no"/>
+<attribute name="COLOR" value="Transparent" constant="no"/>
+<attribute name="PIN_STRUCTURE" value="2x7P" constant="no"/>
+<attribute name="NUMBER_OF_PINS" value="14P" constant="no"/>
+<attribute name="NUMBER_OF_PINS_PER_ROW" value="7" constant="no"/>
+<attribute name="NUMBER_OF_ROWS" value="2" constant="no"/>
+<attribute name="CURRENT_RATING" value="9A" constant="no"/>
+<attribute name="VOLTAGE_RATING_MAX" value="300V" constant="no"/>
+<attribute name="CONTACT_PLATING" value="Tin" constant="no"/>
+<attribute name="CONTACT_MATERIAL" value="Brass" constant="no"/>
+<attribute name="OPERATING_TEMPERATURE" value="-35℃~+105℃" constant="no"/>
+<attribute name="ROW_SPACING" value="4.2mm" constant="no"/>
+<attribute name="PLASTIC_MATERIAL" value="PA66" constant="no"/>
+<attribute name="FLAME_RETARDANT_RATING" value="UL94V-0" constant="no"/>
 </technology>
 </technologies>
 </device>

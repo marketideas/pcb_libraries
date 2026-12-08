@@ -709,132 +709,52 @@
 <text x="0" y="0" size="1.27" layer="25">&gt;NAME</text>
 </package>
 <package name="SOIC-8_L4.9-W3.9-P1.27-LS6.0-BL">
-<wire x1="-2.53" y1="-1.52" x2="2.53" y2="-1.52" width="0.15" layer="21"/>
-<wire x1="-2.53" y1="1.52" x2="2.53" y2="1.52" width="0.15" layer="21"/>
-<wire x1="-2.53" y1="-0.44" x2="-2.53" y2="-1.52" width="0.15" layer="21"/>
-<wire x1="-2.53" y1="0.45" x2="-2.53" y2="1.52" width="0.15" layer="21"/>
-<wire x1="-2.07" y1="-1.52" x2="-2.53" y2="-1.52" width="0.15" layer="21"/>
-<wire x1="-0.8" y1="-1.52" x2="-1.74" y2="-1.52" width="0.15" layer="21"/>
-<wire x1="0.47" y1="-1.52" x2="-0.47" y2="-1.52" width="0.15" layer="21"/>
-<wire x1="1.74" y1="-1.52" x2="0.8" y2="-1.52" width="0.15" layer="21"/>
-<wire x1="2.53" y1="-1.52" x2="2.07" y2="-1.52" width="0.15" layer="21"/>
-<wire x1="2.53" y1="1.52" x2="2.53" y2="-1.52" width="0.15" layer="21"/>
-<wire x1="-2.07" y1="1.52" x2="-2.53" y2="1.52" width="0.15" layer="21"/>
-<wire x1="-0.8" y1="1.52" x2="-1.74" y2="1.52" width="0.15" layer="21"/>
-<wire x1="0.47" y1="1.52" x2="-0.47" y2="1.52" width="0.15" layer="21"/>
-<wire x1="1.74" y1="1.52" x2="0.8" y2="1.52" width="0.15" layer="21"/>
-<wire x1="2.53" y1="1.52" x2="2.07" y2="1.52" width="0.15" layer="21"/>
-<wire x1="-2.45" y1="-1.95" x2="-2.45" y2="1.95" width="0.05" layer="51"/>
-<wire x1="-2.45" y1="1.95" x2="2.45" y2="1.95" width="0.05" layer="51"/>
-<wire x1="2.45" y1="1.95" x2="2.45" y2="-1.95" width="0.05" layer="51"/>
-<wire x1="2.45" y1="-1.95" x2="-2.45" y2="-1.95" width="0.05" layer="51"/>
-<circle x="-2.45" y="-3" radius="0.03" width="0.06" layer="21"/>
-<circle x="-1.9" y="-3.4" radius="0.15" width="0.06" layer="51"/>
-<circle x="-1.9" y="-1.02" radius="0.15" width="0.06" layer="21"/>
-<polygon width="0.01" layer="51">
-<vertex x="-2.115" y="-3"/>
-<vertex x="-2.115" y="-2.165"/>
-<vertex x="-1.695" y="-2.165"/>
-<vertex x="-1.695" y="-3"/>
-</polygon>
-<polygon width="0.01" layer="51">
-<vertex x="-2.115" y="-2.175"/>
-<vertex x="-2.115" y="-1.94"/>
-<vertex x="-1.695" y="-1.94"/>
-<vertex x="-1.695" y="-2.175"/>
-</polygon>
-<polygon width="0.01" layer="51">
-<vertex x="-0.845" y="-3"/>
-<vertex x="-0.845" y="-2.165"/>
-<vertex x="-0.425" y="-2.165"/>
-<vertex x="-0.425" y="-3"/>
-</polygon>
-<polygon width="0.01" layer="51">
-<vertex x="-0.845" y="-2.175"/>
-<vertex x="-0.845" y="-1.94"/>
-<vertex x="-0.425" y="-1.94"/>
-<vertex x="-0.425" y="-2.175"/>
-</polygon>
-<polygon width="0.01" layer="51">
-<vertex x="0.425" y="-3"/>
-<vertex x="0.425" y="-2.165"/>
-<vertex x="0.845" y="-2.165"/>
-<vertex x="0.845" y="-3"/>
-</polygon>
-<polygon width="0.01" layer="51">
-<vertex x="0.425" y="-2.175"/>
-<vertex x="0.425" y="-1.94"/>
-<vertex x="0.845" y="-1.94"/>
-<vertex x="0.845" y="-2.175"/>
-</polygon>
-<polygon width="0.01" layer="51">
-<vertex x="1.695" y="-3"/>
-<vertex x="1.695" y="-2.165"/>
-<vertex x="2.115" y="-2.165"/>
-<vertex x="2.115" y="-3"/>
-</polygon>
-<polygon width="0.01" layer="51">
-<vertex x="1.695" y="-2.175"/>
-<vertex x="1.695" y="-1.94"/>
-<vertex x="2.115" y="-1.94"/>
-<vertex x="2.115" y="-2.175"/>
-</polygon>
-<polygon width="0.01" layer="51">
-<vertex x="-2.115" y="3"/>
-<vertex x="-2.115" y="2.165"/>
-<vertex x="-1.695" y="2.165"/>
-<vertex x="-1.695" y="3"/>
-</polygon>
-<polygon width="0.01" layer="51">
-<vertex x="-2.115" y="2.175"/>
-<vertex x="-2.115" y="1.94"/>
-<vertex x="-1.695" y="1.94"/>
-<vertex x="-1.695" y="2.175"/>
-</polygon>
-<polygon width="0.01" layer="51">
-<vertex x="-0.845" y="3"/>
-<vertex x="-0.845" y="2.165"/>
-<vertex x="-0.425" y="2.165"/>
-<vertex x="-0.425" y="3"/>
-</polygon>
-<polygon width="0.01" layer="51">
-<vertex x="-0.845" y="2.175"/>
-<vertex x="-0.845" y="1.94"/>
-<vertex x="-0.425" y="1.94"/>
-<vertex x="-0.425" y="2.175"/>
-</polygon>
-<polygon width="0.01" layer="51">
-<vertex x="0.425" y="3"/>
-<vertex x="0.425" y="2.165"/>
-<vertex x="0.845" y="2.165"/>
-<vertex x="0.845" y="3"/>
-</polygon>
-<polygon width="0.01" layer="51">
-<vertex x="0.425" y="2.175"/>
-<vertex x="0.425" y="1.94"/>
-<vertex x="0.845" y="1.94"/>
-<vertex x="0.845" y="2.175"/>
-</polygon>
-<polygon width="0.01" layer="51">
-<vertex x="1.695" y="3"/>
-<vertex x="1.695" y="2.165"/>
-<vertex x="2.115" y="2.165"/>
-<vertex x="2.115" y="3"/>
-</polygon>
-<polygon width="0.01" layer="51">
-<vertex x="1.695" y="2.175"/>
-<vertex x="1.695" y="1.94"/>
-<vertex x="2.115" y="1.94"/>
-<vertex x="2.115" y="2.175"/>
-</polygon>
-<smd name="5" x="1.9" y="2.6" dx="0.588" dy="1.8" layer="1"/>
-<smd name="6" x="0.63" y="2.6" dx="0.588" dy="1.8" layer="1"/>
-<smd name="7" x="-0.63" y="2.6" dx="0.588" dy="1.8" layer="1"/>
-<smd name="8" x="-1.9" y="2.6" dx="0.588" dy="1.8" layer="1"/>
-<smd name="4" x="1.9" y="-2.6" dx="0.588" dy="1.8" layer="1"/>
-<smd name="3" x="0.63" y="-2.6" dx="0.588" dy="1.8" layer="1"/>
-<smd name="2" x="-0.63" y="-2.6" dx="0.588" dy="1.8" layer="1"/>
-<smd name="1" x="-1.9" y="-2.6" dx="0.588" dy="1.8" layer="1"/>
+<wire x1="-2.5300" y1="-1.5200" x2="2.5300" y2="-1.5200" width="0.1500" layer="21"/>
+<wire x1="-2.5300" y1="1.5200" x2="2.5300" y2="1.5200" width="0.1500" layer="21"/>
+<wire x1="-2.5300" y1="-0.4400" x2="-2.5300" y2="-1.5200" width="0.1500" layer="21"/>
+<wire x1="-2.5300" y1="0.4500" x2="-2.5300" y2="1.5200" width="0.1500" layer="21"/>
+<wire x1="-2.0700" y1="-1.5200" x2="-2.5300" y2="-1.5200" width="0.1500" layer="21"/>
+<wire x1="-0.8000" y1="-1.5200" x2="-1.7400" y2="-1.5200" width="0.1500" layer="21"/>
+<wire x1="0.4700" y1="-1.5200" x2="-0.4700" y2="-1.5200" width="0.1500" layer="21"/>
+<wire x1="1.7400" y1="-1.5200" x2="0.8000" y2="-1.5200" width="0.1500" layer="21"/>
+<wire x1="2.5300" y1="-1.5200" x2="2.0700" y2="-1.5200" width="0.1500" layer="21"/>
+<wire x1="2.5300" y1="1.5200" x2="2.5300" y2="-1.5200" width="0.1500" layer="21"/>
+<wire x1="-2.0700" y1="1.5200" x2="-2.5300" y2="1.5200" width="0.1500" layer="21"/>
+<wire x1="-0.8000" y1="1.5200" x2="-1.7400" y2="1.5200" width="0.1500" layer="21"/>
+<wire x1="0.4700" y1="1.5200" x2="-0.4700" y2="1.5200" width="0.1500" layer="21"/>
+<wire x1="1.7400" y1="1.5200" x2="0.8000" y2="1.5200" width="0.1500" layer="21"/>
+<wire x1="2.5300" y1="1.5200" x2="2.0700" y2="1.5200" width="0.1500" layer="21"/>
+<wire x1="-2.4500" y1="-1.9500" x2="-2.4500" y2="1.9500" width="0.0500" layer="51"/>
+<wire x1="-2.4500" y1="1.9500" x2="2.4500" y2="1.9500" width="0.0500" layer="51"/>
+<wire x1="2.4500" y1="1.9500" x2="2.4500" y2="-1.9500" width="0.0500" layer="51"/>
+<wire x1="2.4500" y1="-1.9500" x2="-2.4500" y2="-1.9500" width="0.0500" layer="51"/>
+<circle x="-2.4500" y="-3.0000" radius="0.0300" width="0.06" layer="21"/>
+<circle x="-1.9000" y="-3.4000" radius="0.1500" width="0.06" layer="51"/>
+<circle x="-1.9000" y="-1.0200" radius="0.1500" width="0.06" layer="21"/>
+<polygon width="0.01" layer="51"><vertex x="-2.1150" y="-3.0000"/><vertex x="-2.1150" y="-2.1650"/><vertex x="-1.6950" y="-2.1650"/><vertex x="-1.6950" y="-3.0000"/><vertex x="-2.1150" y="-3.0000"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="-2.1150" y="-2.1750"/><vertex x="-2.1150" y="-1.9400"/><vertex x="-1.6950" y="-1.9400"/><vertex x="-1.6950" y="-2.1750"/><vertex x="-2.1150" y="-2.1750"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="-0.8450" y="-3.0000"/><vertex x="-0.8450" y="-2.1650"/><vertex x="-0.4250" y="-2.1650"/><vertex x="-0.4250" y="-3.0000"/><vertex x="-0.8450" y="-3.0000"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="-0.8450" y="-2.1750"/><vertex x="-0.8450" y="-1.9400"/><vertex x="-0.4250" y="-1.9400"/><vertex x="-0.4250" y="-2.1750"/><vertex x="-0.8450" y="-2.1750"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="0.4250" y="-3.0000"/><vertex x="0.4250" y="-2.1650"/><vertex x="0.8450" y="-2.1650"/><vertex x="0.8450" y="-3.0000"/><vertex x="0.4250" y="-3.0000"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="0.4250" y="-2.1750"/><vertex x="0.4250" y="-1.9400"/><vertex x="0.8450" y="-1.9400"/><vertex x="0.8450" y="-2.1750"/><vertex x="0.4250" y="-2.1750"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="1.6950" y="-3.0000"/><vertex x="1.6950" y="-2.1650"/><vertex x="2.1150" y="-2.1650"/><vertex x="2.1150" y="-3.0000"/><vertex x="1.6950" y="-3.0000"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="1.6950" y="-2.1750"/><vertex x="1.6950" y="-1.9400"/><vertex x="2.1150" y="-1.9400"/><vertex x="2.1150" y="-2.1750"/><vertex x="1.6950" y="-2.1750"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="-2.1150" y="3.0000"/><vertex x="-2.1150" y="2.1650"/><vertex x="-1.6950" y="2.1650"/><vertex x="-1.6950" y="3.0000"/><vertex x="-2.1150" y="3.0000"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="-2.1150" y="2.1750"/><vertex x="-2.1150" y="1.9400"/><vertex x="-1.6950" y="1.9400"/><vertex x="-1.6950" y="2.1750"/><vertex x="-2.1150" y="2.1750"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="-0.8450" y="3.0000"/><vertex x="-0.8450" y="2.1650"/><vertex x="-0.4250" y="2.1650"/><vertex x="-0.4250" y="3.0000"/><vertex x="-0.8450" y="3.0000"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="-0.8450" y="2.1750"/><vertex x="-0.8450" y="1.9400"/><vertex x="-0.4250" y="1.9400"/><vertex x="-0.4250" y="2.1750"/><vertex x="-0.8450" y="2.1750"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="0.4250" y="3.0000"/><vertex x="0.4250" y="2.1650"/><vertex x="0.8450" y="2.1650"/><vertex x="0.8450" y="3.0000"/><vertex x="0.4250" y="3.0000"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="0.4250" y="2.1750"/><vertex x="0.4250" y="1.9400"/><vertex x="0.8450" y="1.9400"/><vertex x="0.8450" y="2.1750"/><vertex x="0.4250" y="2.1750"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="1.6950" y="3.0000"/><vertex x="1.6950" y="2.1650"/><vertex x="2.1150" y="2.1650"/><vertex x="2.1150" y="3.0000"/><vertex x="1.6950" y="3.0000"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="1.6950" y="2.1750"/><vertex x="1.6950" y="1.9400"/><vertex x="2.1150" y="1.9400"/><vertex x="2.1150" y="2.1750"/><vertex x="1.6950" y="2.1750"/></polygon>
+<smd name="5" x="1.9000" y="2.6000" dx="0.5880" dy="1.8000" layer="1"/>
+<smd name="6" x="0.6300" y="2.6000" dx="0.5880" dy="1.8000" layer="1"/>
+<smd name="7" x="-0.6300" y="2.6000" dx="0.5880" dy="1.8000" layer="1"/>
+<smd name="8" x="-1.9000" y="2.6000" dx="0.5880" dy="1.8000" layer="1"/>
+<smd name="4" x="1.9000" y="-2.6000" dx="0.5880" dy="1.8000" layer="1"/>
+<smd name="3" x="0.6300" y="-2.6000" dx="0.5880" dy="1.8000" layer="1"/>
+<smd name="2" x="-0.6300" y="-2.6000" dx="0.5880" dy="1.8000" layer="1"/>
+<smd name="1" x="-1.9000" y="-2.6000" dx="0.5880" dy="1.8000" layer="1"/>
 <text x="0" y="0" size="1.27" layer="25">&gt;NAME</text>
 </package>
 <package name="FPC-SMD_FH12-12S-0.5SH-55">
@@ -8886,6 +8806,35 @@
 <smd name="64" x="-5.7000" y="-3.7500" dx="1.5000" dy="0.3000" layer="1"/>
 <text x="0" y="0" size="1.27" layer="25">&gt;NAME</text>
 </package>
+<package name="SOT-23-6_L2.9-W1.7-P0.95-LS2.8-BL">
+<wire x1="-1.5300" y1="-0.9300" x2="-1.5300" y2="0.9300" width="0.1500" layer="21"/>
+<wire x1="1.5300" y1="-0.9300" x2="1.5300" y2="0.9300" width="0.1500" layer="21"/>
+<wire x1="1.4500" y1="-0.8500" x2="1.4500" y2="0.8500" width="0.0500" layer="51"/>
+<wire x1="1.4500" y1="0.8500" x2="-1.4500" y2="0.8500" width="0.0500" layer="51"/>
+<wire x1="-1.4500" y1="0.8500" x2="1.4500" y2="-0.8500" width="0.0500" layer="51"/>
+<circle x="-1.4500" y="-1.4000" radius="0.0300" width="0.06" layer="21"/>
+<circle x="-1.6500" y="-1.2700" radius="0.1000" width="0.06" layer="21"/>
+<circle x="-1.0200" y="-1.0200" radius="0.1000" width="0.06" layer="51"/>
+<polygon width="0.01" layer="51"><vertex x="-0.7500" y="-1.4000"/><vertex x="-0.7500" y="-1.0000"/><vertex x="-1.1500" y="-1.0000"/><vertex x="-0.7500" y="-1.4000"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="-0.7500" y="-1.0100"/><vertex x="-0.7500" y="-0.8400"/><vertex x="-1.1500" y="-0.8400"/><vertex x="-0.7500" y="-1.0100"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="0.2000" y="-1.4000"/><vertex x="0.2000" y="-1.0000"/><vertex x="-0.2000" y="-1.0000"/><vertex x="0.2000" y="-1.4000"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="0.2000" y="-1.0100"/><vertex x="0.2000" y="-0.8400"/><vertex x="-0.2000" y="-0.8400"/><vertex x="0.2000" y="-1.0100"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="1.1500" y="-1.4000"/><vertex x="1.1500" y="-1.0000"/><vertex x="0.7500" y="-1.0000"/><vertex x="1.1500" y="-1.4000"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="1.1500" y="-1.0100"/><vertex x="1.1500" y="-0.8400"/><vertex x="0.7500" y="-0.8400"/><vertex x="1.1500" y="-1.0100"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="1.1500" y="1.4000"/><vertex x="1.1500" y="1.0000"/><vertex x="0.7500" y="1.0000"/><vertex x="1.1500" y="1.4000"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="1.1500" y="1.0100"/><vertex x="1.1500" y="0.8400"/><vertex x="0.7500" y="0.8400"/><vertex x="1.1500" y="1.0100"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="0.2000" y="1.4000"/><vertex x="0.2000" y="1.0000"/><vertex x="-0.2000" y="1.0000"/><vertex x="0.2000" y="1.4000"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="0.2000" y="1.0100"/><vertex x="0.2000" y="0.8400"/><vertex x="-0.2000" y="0.8400"/><vertex x="0.2000" y="1.0100"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="-0.7500" y="1.4000"/><vertex x="-0.7500" y="1.0000"/><vertex x="-1.1500" y="1.0000"/><vertex x="-0.7500" y="1.4000"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="-0.7500" y="1.0100"/><vertex x="-0.7500" y="0.8400"/><vertex x="-1.1500" y="0.8400"/><vertex x="-0.7500" y="1.0100"/></polygon>
+<smd name="1" x="-0.9500" y="-1.1500" dx="0.5320" dy="0.9900" layer="1"/>
+<smd name="2" x="0.0000" y="-1.1500" dx="0.5320" dy="0.9900" layer="1"/>
+<smd name="3" x="0.9500" y="-1.1500" dx="0.5320" dy="0.9900" layer="1"/>
+<smd name="4" x="0.9500" y="1.1500" dx="0.5320" dy="0.9900" layer="1"/>
+<smd name="5" x="0.0000" y="1.1500" dx="0.5320" dy="0.9900" layer="1"/>
+<smd name="6" x="-0.9500" y="1.1500" dx="0.5320" dy="0.9900" layer="1"/>
+<text x="0" y="0" size="1.27" layer="25">&gt;NAME</text>
+</package>
 </packages>
 <symbols>
 <symbol name="AMS1117-3.3_LCSC">
@@ -9007,22 +8956,22 @@
 <text x="0" y="24.32" size="1.27" layer="96">&gt;VALUE</text>
 </symbol>
 <symbol name="FM24W256-GTR_LCSC">
-<wire x1="-7.62" y1="6.86" x2="7.62" y2="6.86" width="0.254" layer="94"/>
-<wire x1="7.62" y1="6.86" x2="7.62" y2="-6.86" width="0.254" layer="94"/>
-<wire x1="7.62" y1="-6.86" x2="-7.62" y2="-6.86" width="0.254" layer="94"/>
-<wire x1="-7.62" y1="-6.86" x2="-7.62" y2="6.86" width="0.254" layer="94"/>
-<circle x="-6.35" y="5.59" radius="0.38" width="0.254" layer="94"/>
-<circle x="-6.35" y="5.59" radius="0.38" width="0.254" layer="94"/>
-<pin name="A0" x="-10.16" y="3.81" length="short"/>
-<pin name="A1" x="-10.16" y="1.27" length="short"/>
-<pin name="A2" x="-10.16" y="-1.27" length="short"/>
-<pin name="VSS" x="-10.16" y="-3.81" length="short"/>
-<pin name="SDA" x="10.16" y="-3.81" length="short" rot="R180"/>
-<pin name="SCL" x="10.16" y="-1.27" length="short" rot="R180"/>
-<pin name="WP" x="10.16" y="1.27" length="short" rot="R180"/>
-<pin name="VDD" x="10.16" y="3.81" length="short" rot="R180"/>
-<text x="0" y="8.86" size="1.27" layer="95">&gt;NAME</text>
-<text x="0" y="10.86" size="1.27" layer="96">&gt;VALUE</text>
+<wire x1="-7.6200" y1="6.8600" x2="7.6200" y2="6.8600" width="0.2540" layer="94"/>
+<wire x1="7.6200" y1="6.8600" x2="7.6200" y2="-6.8600" width="0.2540" layer="94"/>
+<wire x1="7.6200" y1="-6.8600" x2="-7.6200" y2="-6.8600" width="0.2540" layer="94"/>
+<wire x1="-7.6200" y1="-6.8600" x2="-7.6200" y2="6.8600" width="0.2540" layer="94"/>
+<circle x="-6.3500" y="5.5900" radius="0.3800" width="0.2540" layer="94"/>
+<circle x="-6.3500" y="5.5900" radius="0.3800" width="0.2540" layer="94"/>
+<pin name="A0" x="-10.1600" y="3.8100" length="short" direction="io" rot="R0" visible="both"/>
+<pin name="A1" x="-10.1600" y="1.2700" length="short" direction="io" rot="R0" visible="both"/>
+<pin name="A2" x="-10.1600" y="-1.2700" length="short" direction="io" rot="R0" visible="both"/>
+<pin name="VSS" x="-10.1600" y="-3.8100" length="short" direction="io" rot="R0" visible="both"/>
+<pin name="SDA" x="10.1600" y="-3.8100" length="short" direction="io" rot="R180" visible="both"/>
+<pin name="SCL" x="10.1600" y="-1.2700" length="short" direction="io" rot="R180" visible="both"/>
+<pin name="WP" x="10.1600" y="1.2700" length="short" direction="io" rot="R180" visible="both"/>
+<pin name="VDD" x="10.1600" y="3.8100" length="short" direction="io" rot="R180" visible="both"/>
+<text x="0" y="8.8600" size="1.27" layer="95">&gt;NAME</text>
+<text x="0" y="10.8600" size="1.27" layer="96">&gt;VALUE</text>
 </symbol>
 <symbol name="FH12-12S-0.5SH_55__LCSC">
 <wire x1="-5.08" y1="16.51" x2="3.81" y2="16.51" width="0.254" layer="94"/>
@@ -11086,6 +11035,21 @@
 <text x="0" y="43.9100" size="1.27" layer="95">&gt;NAME</text>
 <text x="0" y="45.9100" size="1.27" layer="96">&gt;VALUE</text>
 </symbol>
+<symbol name="CH217A_LCSC">
+<wire x1="-8.8900" y1="5.0800" x2="8.8900" y2="5.0800" width="0.2540" layer="94"/>
+<wire x1="8.8900" y1="5.0800" x2="8.8900" y2="-5.0800" width="0.2540" layer="94"/>
+<wire x1="8.8900" y1="-5.0800" x2="-8.8900" y2="-5.0800" width="0.2540" layer="94"/>
+<wire x1="-8.8900" y1="-5.0800" x2="-8.8900" y2="5.0800" width="0.2540" layer="94"/>
+<circle x="-7.6200" y="3.8100" radius="0.3800" width="0.2540" layer="94"/>
+<pin name="VOUT" x="-11.4300" y="2.5400" length="short" direction="io" rot="R0" visible="both"/>
+<pin name="GND" x="-11.4300" y="-0.0000" length="short" direction="io" rot="R0" visible="both"/>
+<pin name="__FLAG_" x="-11.4300" y="-2.5400" length="short" direction="io" rot="R0" visible="both"/>
+<pin name="__EN_" x="11.4300" y="-2.5400" length="short" direction="io" rot="R180" visible="both"/>
+<pin name="ISET" x="11.4300" y="-0.0000" length="short" direction="io" rot="R180" visible="both"/>
+<pin name="VIN" x="11.4300" y="2.5400" length="short" direction="io" rot="R180" visible="both"/>
+<text x="0" y="7.0800" size="1.27" layer="95">&gt;NAME</text>
+<text x="0" y="9.0800" size="1.27" layer="96">&gt;VALUE</text>
+</symbol>
 </symbols>
 <devicesets>
 <deviceset name="AMS1117-3.3_LCSC" prefix="U">
@@ -11392,7 +11356,7 @@
 </devices>
 </deviceset>
 <deviceset name="FM24W256-GTR_LCSC" prefix="U">
-<description>&lt;b&gt;Description:&lt;/b&gt; 256Kbit 2.7V~5.5V 1MHz I2C SOIC-8 Memory RoHS&lt;br/&gt;&lt;b&gt;Manufacturer:&lt;/b&gt; Infineon/CYPRESS&lt;br/&gt;&lt;b&gt;MPN:&lt;/b&gt; FM24W256-GTR&lt;br/&gt;&lt;b&gt;LCSC Part:&lt;/b&gt; C66020&lt;br/&gt;&lt;b&gt;Category:&lt;/b&gt; Memory&lt;br/&gt;&lt;b&gt;Datasheet:&lt;/b&gt; https://datasheet.lcsc.com/datasheet/pdf/270a5fb7a43143b6a3b8bc1f619dc0d0.pdf?productCode=C66020</description>
+<description>&lt;b&gt;Description:&lt;/b&gt; 256Kbit 1MHz I2C SOIC-8 Memory RoHS&lt;br/&gt;&lt;b&gt;Manufacturer:&lt;/b&gt; Infineon/CYPRESS&lt;br/&gt;&lt;b&gt;MPN:&lt;/b&gt; FM24W256-GTR&lt;br/&gt;&lt;b&gt;LCSC Part:&lt;/b&gt; C66020&lt;br/&gt;&lt;b&gt;Category:&lt;/b&gt; Memory&lt;br/&gt;&lt;b&gt;Datasheet:&lt;/b&gt; https://datasheet.lcsc.com/datasheet/pdf/270a5fb7a43143b6a3b8bc1f619dc0d0.pdf?productCode=C66020</description>
 <gates>
 <gate name="G$1" symbol="FM24W256-GTR_LCSC" x="0" y="0"/>
 </gates>
@@ -11402,33 +11366,32 @@
 <connect gate="G$1" pin="A0" pad="1"/>
 <connect gate="G$1" pin="A1" pad="2"/>
 <connect gate="G$1" pin="A2" pad="3"/>
-<connect gate="G$1" pin="SCL" pad="6"/>
-<connect gate="G$1" pin="SDA" pad="5"/>
-<connect gate="G$1" pin="VDD" pad="8"/>
 <connect gate="G$1" pin="VSS" pad="4"/>
+<connect gate="G$1" pin="SDA" pad="5"/>
+<connect gate="G$1" pin="SCL" pad="6"/>
 <connect gate="G$1" pin="WP" pad="7"/>
+<connect gate="G$1" pin="VDD" pad="8"/>
 </connects>
 <technologies>
 <technology name="">
-<attribute name="CATEGORY" value="Memory" constant="no"/>
-<attribute name="CLOCK_FREQUENCY" value="1MHz" constant="no"/>
-<attribute name="CURRENT_SUPPLY" value="400uA" constant="no"/>
-<attribute name="DATASHEET" value="https://datasheet.lcsc.com/datasheet/pdf/270a5fb7a43143b6a3b8bc1f619dc0d0.pdf?productCode=C66020" constant="no"/>
-<attribute name="DATA_RETENTION_TDR_YEAR" value="151 years" constant="no"/>
-<attribute name="DESCRIPTION" value="256Kbit 2.7V~5.5V 1MHz I2C SOIC-8 Memory RoHS" constant="no"/>
-<attribute name="INTERFACE" value="I2C" constant="no"/>
 <attribute name="LCSC_PART" value="C66020" constant="no"/>
-<attribute name="LCSC_STOCK" value="10803" constant="no"/>
-<attribute name="MANUFACTURER" value="Infineon/CYPRESS" constant="no"/>
-<attribute name="MEMORY_SIZE" value="256Kbit" constant="no"/>
 <attribute name="MPN" value="FM24W256-GTR" constant="no"/>
-<attribute name="OPERATING_TEMPERATURE" value="-40℃~+85℃" constant="no"/>
 <attribute name="PARTNO" value="FM24W256-GTR" constant="no"/>
-<attribute name="PRICING_1000" value="$2.5886/unit @ 1000" constant="no"/>
-<attribute name="PRICING_50" value="$3.1497/unit @ 50" constant="no"/>
-<attribute name="PROGRAM_ERASE_CYCLES" value="100,000,000,000,000 Cycles" constant="no"/>
+<attribute name="MANUFACTURER" value="Infineon/CYPRESS" constant="no"/>
+<attribute name="DESCRIPTION" value="256Kbit 1MHz I2C SOIC-8 Memory RoHS" constant="no"/>
+<attribute name="CATEGORY" value="Memory" constant="no"/>
+<attribute name="DATASHEET" value="https://datasheet.lcsc.com/datasheet/pdf/270a5fb7a43143b6a3b8bc1f619dc0d0.pdf?productCode=C66020" constant="no"/>
+<attribute name="PRICING_50" value="$3.196/unit @ 50" constant="no"/>
+<attribute name="PRICING_1000" value="$2.6266/unit @ 1000" constant="no"/>
+<attribute name="LCSC_STOCK" value="4950" constant="no"/>
+<attribute name="INTERFACE" value="I2C" constant="no"/>
+<attribute name="VOLTAGE_SUPPLY" value="2.7V~5.5V;400uA" constant="no"/>
+<attribute name="OPERATING_TEMPERATURE" value="-40℃~+85℃" constant="no"/>
+<attribute name="MEMORY_SIZE" value="256Kbit" constant="no"/>
 <attribute name="STANDBY_SUPPLY_CURRENT" value="15uA" constant="no"/>
-<attribute name="VOLTAGE_SUPPLY" value="2.7V~5.5V" constant="no"/>
+<attribute name="CLOCK_FREQUENCY" value="1MHz" constant="no"/>
+<attribute name="PROGRAM_ERASE_CYCLES" value="100,000,000,000,000 Cycles" constant="no"/>
+<attribute name="DATA_RETENTION_TDR_YEAR" value="151 years" constant="no"/>
 </technology>
 </technologies>
 </device>
@@ -15403,6 +15366,46 @@
 <attribute name="NUMBER_OF_I_O" value="51" constant="no"/>
 <attribute name="ADC_BIT" value="12bit" constant="no"/>
 <attribute name="DAC_BIT" value="12bit" constant="no"/>
+</technology>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="CH217A_LCSC" prefix="U">
+<description>&lt;b&gt;Description:&lt;/b&gt; 1 Active Low 2.7A Load Switch SOT-23-6 Power Distribution Switches, Load Drivers RoHS&lt;br/&gt;&lt;b&gt;Manufacturer:&lt;/b&gt; WCH&lt;br/&gt;&lt;b&gt;MPN:&lt;/b&gt; CH217A&lt;br/&gt;&lt;b&gt;LCSC Part:&lt;/b&gt; C54973763&lt;br/&gt;&lt;b&gt;Category:&lt;/b&gt; Power Distribution Switches, Load Drivers&lt;br/&gt;&lt;b&gt;Datasheet:&lt;/b&gt; https://datasheet.lcsc.com/datasheet/pdf/f9282a3814397574d68c238f19502429.pdf?productCode=C54973763</description>
+<gates>
+<gate name="G$1" symbol="CH217A_LCSC" x="0" y="0"/>
+</gates>
+<devices>
+<device name="" package="SOT-23-6_L2.9-W1.7-P0.95-LS2.8-BL">
+<connects>
+<connect gate="G$1" pin="VOUT" pad="1"/>
+<connect gate="G$1" pin="GND" pad="2"/>
+<connect gate="G$1" pin="__FLAG_" pad="3"/>
+<connect gate="G$1" pin="__EN_" pad="4"/>
+<connect gate="G$1" pin="ISET" pad="5"/>
+<connect gate="G$1" pin="VIN" pad="6"/>
+</connects>
+<technologies>
+<technology name="">
+<attribute name="LCSC_PART" value="C54973763" constant="no"/>
+<attribute name="MPN" value="CH217A" constant="no"/>
+<attribute name="PARTNO" value="CH217A" constant="no"/>
+<attribute name="MANUFACTURER" value="WCH" constant="no"/>
+<attribute name="DESCRIPTION" value="1 Active Low 2.7A Load Switch SOT-23-6 Power Distribution Switches, Load Drivers RoHS" constant="no"/>
+<attribute name="CATEGORY" value="Power Distribution Switches, Load Drivers" constant="no"/>
+<attribute name="DATASHEET" value="https://datasheet.lcsc.com/datasheet/pdf/f9282a3814397574d68c238f19502429.pdf?productCode=C54973763" constant="no"/>
+<attribute name="PRICING_50" value="$0.0795/unit @ 50" constant="no"/>
+<attribute name="PRICING_1000" value="$0.0615/unit @ 1000" constant="no"/>
+<attribute name="LCSC_STOCK" value="12065" constant="no"/>
+<attribute name="TYPE" value="Load Switch" constant="no"/>
+<attribute name="NUMBER_OF_CHANNELS" value="1" constant="no"/>
+<attribute name="RDS_ON" value="70mΩ" constant="no"/>
+<attribute name="OPERATING_VOLTAGE" value="2.7V~5.5V" constant="no"/>
+<attribute name="CONTROL_INPUT_LOGIC" value="Active Low" constant="no"/>
+<attribute name="MAXIMUM_CONTINUOUS_CURRENT" value="2.7A" constant="no"/>
+<attribute name="OPERATING_TEMPERATURE" value="-40℃~+85℃" constant="no"/>
+<attribute name="FEATURES" value="Overcurrent Protection;Short-Circuit  Protection;Over temperature protection;Under-voltage lockout;Reverse current blocking;Output discharge function;Soft-start" constant="no"/>
 </technology>
 </technologies>
 </device>

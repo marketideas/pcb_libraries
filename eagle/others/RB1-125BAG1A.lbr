@@ -336,6 +336,7 @@
 <pin name="R6" x="-20.32" y="-15.24" length="short" direction="in"/>
 <pin name="CT" x="-20.32" y="-5.08" length="short" direction="in"/>
 <pin name="R5" x="-20.32" y="-12.7" length="short" direction="in"/>
+<pin name="SHIELD" x="0" y="-40.64" length="short" direction="pas" rot="R90"/>
 </symbol>
 </symbols>
 <devicesets>
@@ -357,6 +358,7 @@
 <connect gate="G$1" pin="R6" pad="R6"/>
 <connect gate="G$1" pin="RD+" pad="R7"/>
 <connect gate="G$1" pin="RD-" pad="R8"/>
+<connect gate="G$1" pin="SHIELD" pad="S1 S2"/>
 <connect gate="G$1" pin="TD+" pad="R1"/>
 <connect gate="G$1" pin="TD-" pad="R2"/>
 </connects>

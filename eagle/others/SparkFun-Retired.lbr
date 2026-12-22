@@ -49081,6 +49081,13 @@ part number 2062-2P from STA</description>
 <text x="-2.54" y="-3.175" size="0.8128" layer="27">&gt;VALUE</text>
 </package>
 </packages>
+<packages3d>
+<package3d name="EIA3216" urn="urn:adsk.eagle:package:41385961/1" type="box">
+<packageinstances>
+<packageinstance name="EIA3216"/>
+</packageinstances>
+</package3d>
+</packages3d>
 <symbols>
 <symbol name="ANDROID-ELECTRIC_SHEEP_LOGO">
 <wire x1="-3.81" y1="2.54" x2="-3.81" y2="-2.54" width="0.254" layer="94"/>
@@ -61662,6 +61669,9 @@ CAP-00811- 16V 10% (EIA-3216)</description>
 <connect gate="G$1" pin="+" pad="A"/>
 <connect gate="G$1" pin="-" pad="C"/>
 </connects>
+<package3dinstances>
+<package3dinstance package3d_urn="urn:adsk.eagle:package:41385961/1"/>
+</package3dinstances>
 <technologies>
 <technology name="">
 <attribute name="PROD_ID" value="CAP-00811"/>

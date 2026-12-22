@@ -7867,7 +7867,7 @@
 <wire x1="-7" y1="7" x2="-7" y2="-7" width="0.05" layer="51"/>
 <circle x="-8" y="8" radius="0.03" width="0.06" layer="21"/>
 <circle x="-6" y="6.07" radius="0.2" width="0.06" layer="21"/>
-<circle x="-9.12" y="6" radius="0.25" width="0.06" layer="21"/>
+<circle x="-9.12" y="6.15" radius="0.2" width="0.12" layer="21"/>
 <circle x="-9.12" y="6" radius="0.25" width="0.06" layer="51"/>
 <polygon width="0.01" layer="51">
 <vertex x="-8" y="5.875"/>
@@ -15642,6 +15642,325 @@
 <smd name="3" x="0" y="0" dx="12" dy="12" layer="1"/>
 <text x="0" y="0" size="1.27" layer="25">&gt;NAME</text>
 </package>
+<package name="SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL">
+<wire x1="-5.03" y1="-1.52" x2="-5.03" y2="1.52" width="0.15" layer="21"/>
+<wire x1="-5.03" y1="1.52" x2="5.03" y2="1.52" width="0.15" layer="21"/>
+<wire x1="5.03" y1="1.52" x2="5.03" y2="-1.52" width="0.15" layer="21"/>
+<wire x1="5.03" y1="-1.52" x2="-5.03" y2="-1.52" width="0.15" layer="21"/>
+<wire x1="-4.95" y1="-1.95" x2="-4.95" y2="1.95" width="0.05" layer="51"/>
+<wire x1="-4.95" y1="1.95" x2="4.95" y2="1.95" width="0.05" layer="51"/>
+<wire x1="4.95" y1="1.95" x2="4.95" y2="-1.95" width="0.05" layer="51"/>
+<wire x1="4.95" y1="-1.95" x2="-4.95" y2="-1.95" width="0.05" layer="51"/>
+<circle x="-4.95" y="-3" radius="0.03" width="0.06" layer="21"/>
+<circle x="-4.45" y="-3.4" radius="0.25" width="0.06" layer="51"/>
+<circle x="-4.45" y="-0.77" radius="0.16" width="0.06" layer="21"/>
+<circle x="-5.21" y="-2.67" radius="0.15" width="0.06" layer="21"/>
+<polygon width="0.01" layer="51">
+<vertex x="-4.66" y="-3"/>
+<vertex x="-4.66" y="-2.3"/>
+<vertex x="-4.23" y="-2.3"/>
+<vertex x="-4.23" y="-3"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="-4.66" y="-2.31"/>
+<vertex x="-4.66" y="-1.94"/>
+<vertex x="-4.23" y="-1.94"/>
+<vertex x="-4.23" y="-2.31"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="-3.39" y="-3"/>
+<vertex x="-3.39" y="-2.3"/>
+<vertex x="-2.96" y="-2.3"/>
+<vertex x="-2.96" y="-3"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="-3.39" y="-2.31"/>
+<vertex x="-3.39" y="-1.94"/>
+<vertex x="-2.96" y="-1.94"/>
+<vertex x="-2.96" y="-2.31"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="-2.12" y="-3"/>
+<vertex x="-2.12" y="-2.3"/>
+<vertex x="-1.69" y="-2.3"/>
+<vertex x="-1.69" y="-3"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="-2.12" y="-2.31"/>
+<vertex x="-2.12" y="-1.94"/>
+<vertex x="-1.69" y="-1.94"/>
+<vertex x="-1.69" y="-2.31"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="-0.85" y="-3"/>
+<vertex x="-0.85" y="-2.3"/>
+<vertex x="-0.42" y="-2.3"/>
+<vertex x="-0.42" y="-3"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="-0.85" y="-2.31"/>
+<vertex x="-0.85" y="-1.94"/>
+<vertex x="-0.42" y="-1.94"/>
+<vertex x="-0.42" y="-2.31"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="0.42" y="-3"/>
+<vertex x="0.42" y="-2.3"/>
+<vertex x="0.85" y="-2.3"/>
+<vertex x="0.85" y="-3"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="0.42" y="-2.31"/>
+<vertex x="0.42" y="-1.94"/>
+<vertex x="0.85" y="-1.94"/>
+<vertex x="0.85" y="-2.31"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="1.69" y="-3"/>
+<vertex x="1.69" y="-2.3"/>
+<vertex x="2.12" y="-2.3"/>
+<vertex x="2.12" y="-3"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="1.69" y="-2.31"/>
+<vertex x="1.69" y="-1.94"/>
+<vertex x="2.12" y="-1.94"/>
+<vertex x="2.12" y="-2.31"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="2.96" y="-3"/>
+<vertex x="2.96" y="-2.3"/>
+<vertex x="3.39" y="-2.3"/>
+<vertex x="3.39" y="-3"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="2.96" y="-2.31"/>
+<vertex x="2.96" y="-1.94"/>
+<vertex x="3.39" y="-1.94"/>
+<vertex x="3.39" y="-2.31"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="4.23" y="-3"/>
+<vertex x="4.23" y="-2.3"/>
+<vertex x="4.66" y="-2.3"/>
+<vertex x="4.66" y="-3"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="4.23" y="-2.31"/>
+<vertex x="4.23" y="-1.94"/>
+<vertex x="4.66" y="-1.94"/>
+<vertex x="4.66" y="-2.31"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="-4.66" y="3"/>
+<vertex x="-4.66" y="2.3"/>
+<vertex x="-4.23" y="2.3"/>
+<vertex x="-4.23" y="3"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="-4.66" y="2.31"/>
+<vertex x="-4.66" y="1.94"/>
+<vertex x="-4.23" y="1.94"/>
+<vertex x="-4.23" y="2.31"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="-3.39" y="3"/>
+<vertex x="-3.39" y="2.3"/>
+<vertex x="-2.96" y="2.3"/>
+<vertex x="-2.96" y="3"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="-3.39" y="2.31"/>
+<vertex x="-3.39" y="1.94"/>
+<vertex x="-2.96" y="1.94"/>
+<vertex x="-2.96" y="2.31"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="-2.12" y="3"/>
+<vertex x="-2.12" y="2.3"/>
+<vertex x="-1.69" y="2.3"/>
+<vertex x="-1.69" y="3"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="-2.12" y="2.31"/>
+<vertex x="-2.12" y="1.94"/>
+<vertex x="-1.69" y="1.94"/>
+<vertex x="-1.69" y="2.31"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="-0.85" y="3"/>
+<vertex x="-0.85" y="2.3"/>
+<vertex x="-0.42" y="2.3"/>
+<vertex x="-0.42" y="3"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="-0.85" y="2.31"/>
+<vertex x="-0.85" y="1.94"/>
+<vertex x="-0.42" y="1.94"/>
+<vertex x="-0.42" y="2.31"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="0.42" y="3"/>
+<vertex x="0.42" y="2.3"/>
+<vertex x="0.85" y="2.3"/>
+<vertex x="0.85" y="3"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="0.42" y="2.31"/>
+<vertex x="0.42" y="1.94"/>
+<vertex x="0.85" y="1.94"/>
+<vertex x="0.85" y="2.31"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="1.69" y="3"/>
+<vertex x="1.69" y="2.3"/>
+<vertex x="2.12" y="2.3"/>
+<vertex x="2.12" y="3"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="1.69" y="2.31"/>
+<vertex x="1.69" y="1.94"/>
+<vertex x="2.12" y="1.94"/>
+<vertex x="2.12" y="2.31"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="2.96" y="3"/>
+<vertex x="2.96" y="2.3"/>
+<vertex x="3.39" y="2.3"/>
+<vertex x="3.39" y="3"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="2.96" y="2.31"/>
+<vertex x="2.96" y="1.94"/>
+<vertex x="3.39" y="1.94"/>
+<vertex x="3.39" y="2.31"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="4.23" y="3"/>
+<vertex x="4.23" y="2.3"/>
+<vertex x="4.66" y="2.3"/>
+<vertex x="4.66" y="3"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="4.23" y="2.31"/>
+<vertex x="4.23" y="1.94"/>
+<vertex x="4.66" y="1.94"/>
+<vertex x="4.66" y="2.31"/>
+</polygon>
+<smd name="1" x="-4.45" y="-2.74" dx="0.602" dy="1.971" layer="1"/>
+<smd name="2" x="-3.17" y="-2.74" dx="0.602" dy="1.971" layer="1"/>
+<smd name="3" x="-1.9" y="-2.74" dx="0.602" dy="1.971" layer="1"/>
+<smd name="4" x="-0.63" y="-2.74" dx="0.602" dy="1.971" layer="1"/>
+<smd name="5" x="0.63" y="-2.74" dx="0.602" dy="1.971" layer="1"/>
+<smd name="6" x="1.9" y="-2.74" dx="0.602" dy="1.971" layer="1"/>
+<smd name="7" x="3.17" y="-2.74" dx="0.602" dy="1.971" layer="1"/>
+<smd name="8" x="4.45" y="-2.74" dx="0.602" dy="1.971" layer="1"/>
+<smd name="16" x="-4.45" y="2.74" dx="0.602" dy="1.971" layer="1"/>
+<smd name="15" x="-3.17" y="2.74" dx="0.602" dy="1.971" layer="1"/>
+<smd name="14" x="-1.9" y="2.74" dx="0.602" dy="1.971" layer="1"/>
+<smd name="13" x="-0.63" y="2.74" dx="0.602" dy="1.971" layer="1"/>
+<smd name="12" x="0.63" y="2.74" dx="0.602" dy="1.971" layer="1"/>
+<smd name="11" x="1.9" y="2.74" dx="0.602" dy="1.971" layer="1"/>
+<smd name="10" x="3.17" y="2.74" dx="0.602" dy="1.971" layer="1"/>
+<smd name="9" x="4.45" y="2.74" dx="0.602" dy="1.971" layer="1"/>
+<text x="0" y="0" size="1.27" layer="25">&gt;NAME</text>
+</package>
+<package name="LED-SEG-SMD_10P-L12.0-W10.0-P2.54_GS2022AR-G">
+<wire x1="1.4" y1="-2.3" x2="3.18" y2="-2.3" width="0.25" layer="21"/>
+<wire x1="3.56" y1="-0.14" x2="3.56" y2="-1.92" width="0.25" layer="21"/>
+<wire x1="1.02" y1="-0.14" x2="1.02" y2="-1.92" width="0.25" layer="21"/>
+<wire x1="1.4" y1="0.24" x2="3.18" y2="0.24" width="0.25" layer="21"/>
+<wire x1="1.4" y1="2.78" x2="3.18" y2="2.78" width="0.25" layer="21"/>
+<wire x1="3.56" y1="2.53" x2="3.56" y2="0.62" width="0.25" layer="21"/>
+<wire x1="1.02" y1="2.53" x2="1.02" y2="0.62" width="0.25" layer="21"/>
+<wire x1="-3.5" y1="-2.3" x2="-1.72" y2="-2.3" width="0.25" layer="21"/>
+<wire x1="-1.34" y1="-0.14" x2="-1.34" y2="-1.92" width="0.25" layer="21"/>
+<wire x1="-3.88" y1="-0.14" x2="-3.88" y2="-1.92" width="0.25" layer="21"/>
+<wire x1="-3.5" y1="0.24" x2="-1.72" y2="0.24" width="0.25" layer="21"/>
+<wire x1="-3.5" y1="2.78" x2="-1.72" y2="2.78" width="0.25" layer="21"/>
+<wire x1="-1.34" y1="2.53" x2="-1.34" y2="0.62" width="0.25" layer="21"/>
+<wire x1="-3.88" y1="2.53" x2="-3.88" y2="0.62" width="0.25" layer="21"/>
+<wire x1="6" y1="3.47" x2="6" y2="-3.47" width="0.25" layer="21"/>
+<wire x1="-6" y1="3.47" x2="-6" y2="-3.47" width="0.25" layer="21"/>
+<wire x1="-6" y1="-5" x2="-6" y2="5" width="0.05" layer="51"/>
+<wire x1="-6" y1="5" x2="6" y2="5" width="0.05" layer="51"/>
+<wire x1="6" y1="5" x2="6" y2="-5" width="0.05" layer="51"/>
+<wire x1="6" y1="-5" x2="-6" y2="-5" width="0.05" layer="51"/>
+<circle x="-6" y="-5" radius="0.03" width="0.06" layer="21"/>
+<circle x="-0.46" y="-2.3" radius="0.13" width="0.06" layer="21"/>
+<circle x="4.44" y="-2.3" radius="0.13" width="0.06" layer="21"/>
+<polygon width="0.01" layer="51">
+<vertex x="-5.9801" y="3.8001"/>
+<vertex x="-5.9801" y="5.0001"/>
+<vertex x="-4.1801" y="5.0001"/>
+<vertex x="-4.1801" y="3.8001"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="-3.4401" y="3.8001"/>
+<vertex x="-3.4401" y="5.0001"/>
+<vertex x="-1.6401" y="5.0001"/>
+<vertex x="-1.6401" y="3.8001"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="-0.9001" y="3.8001"/>
+<vertex x="-0.9001" y="5.0001"/>
+<vertex x="0.8999" y="5.0001"/>
+<vertex x="0.8999" y="3.8001"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="1.6399" y="3.8"/>
+<vertex x="1.6399" y="5"/>
+<vertex x="3.4399" y="5"/>
+<vertex x="3.4399" y="3.8"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="4.1799" y="3.8"/>
+<vertex x="4.1799" y="5"/>
+<vertex x="5.9799" y="5"/>
+<vertex x="5.9799" y="3.8"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="4.1799" y="-4.9999"/>
+<vertex x="4.1799" y="-3.7999"/>
+<vertex x="5.9799" y="-3.7999"/>
+<vertex x="5.9799" y="-4.9999"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="1.6399" y="-4.9999"/>
+<vertex x="1.6399" y="-3.7999"/>
+<vertex x="3.4399" y="-3.7999"/>
+<vertex x="3.4399" y="-4.9999"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="-0.9001" y="-5"/>
+<vertex x="-0.9001" y="-3.8"/>
+<vertex x="0.8999" y="-3.8"/>
+<vertex x="0.8999" y="-5"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="-3.4401" y="-5"/>
+<vertex x="-3.4401" y="-3.8"/>
+<vertex x="-1.6401" y="-3.8"/>
+<vertex x="-1.6401" y="-5"/>
+</polygon>
+<polygon width="0.01" layer="51">
+<vertex x="-5.9801" y="-5"/>
+<vertex x="-5.9801" y="-3.8"/>
+<vertex x="-4.1801" y="-3.8"/>
+<vertex x="-4.1801" y="-5"/>
+</polygon>
+<smd name="1" x="-5.08" y="-5.15" dx="2" dy="2.9" layer="1"/>
+<smd name="2" x="-2.54" y="-5.15" dx="2" dy="2.9" layer="1"/>
+<smd name="3" x="0" y="-5.15" dx="2" dy="2.9" layer="1"/>
+<smd name="4" x="2.54" y="-5.15" dx="2" dy="2.9" layer="1"/>
+<smd name="5" x="5.08" y="-5.15" dx="2" dy="2.9" layer="1"/>
+<smd name="6" x="5.08" y="5.15" dx="2" dy="2.9" layer="1"/>
+<smd name="7" x="2.54" y="5.15" dx="2" dy="2.9" layer="1"/>
+<smd name="8" x="0" y="5.15" dx="2" dy="2.9" layer="1"/>
+<smd name="9" x="-2.54" y="5.15" dx="2" dy="2.9" layer="1"/>
+<smd name="10" x="-5.08" y="5.15" dx="2" dy="2.9" layer="1"/>
+<text x="0" y="0" size="1.27" layer="25">&gt;NAME</text>
+</package>
 </packages>
 <symbols>
 <symbol name="AMS1117-3.3_LCSC">
@@ -18188,6 +18507,285 @@
 <pin name="-" x="-5.08" y="0" length="middle" direction="in"/>
 <text x="0" y="4.29" size="1.27" layer="95">&gt;NAME</text>
 <text x="0" y="6.29" size="1.27" layer="96">&gt;VALUE</text>
+</symbol>
+<symbol name="74HCT595D_118_LCSC">
+<wire x1="-10.16" y1="13.21" x2="10.16" y2="13.21" width="0.254" layer="94"/>
+<wire x1="10.16" y1="13.21" x2="10.16" y2="-10.67" width="0.254" layer="94"/>
+<wire x1="10.16" y1="-10.67" x2="-10.16" y2="-10.67" width="0.254" layer="94"/>
+<wire x1="-10.16" y1="-10.67" x2="-10.16" y2="13.21" width="0.254" layer="94"/>
+<circle x="-8.89" y="11.94" radius="0.38" width="0.254" layer="94"/>
+<pin name="Q1" x="-12.7" y="10.16" length="short"/>
+<pin name="Q2" x="-12.7" y="7.62" length="short"/>
+<pin name="Q3" x="-12.7" y="5.08" length="short"/>
+<pin name="Q4" x="-12.7" y="2.54" length="short"/>
+<pin name="Q5" x="-12.7" y="0" length="short"/>
+<pin name="Q6" x="-12.7" y="-2.54" length="short"/>
+<pin name="Q7" x="-12.7" y="-5.08" length="short"/>
+<pin name="GND" x="-12.7" y="-7.62" length="short"/>
+<pin name="Q7S" x="12.7" y="-7.62" length="short" rot="R180"/>
+<pin name="__MR_" x="12.7" y="-5.08" length="short" rot="R180"/>
+<pin name="SHCP" x="12.7" y="-2.54" length="short" rot="R180"/>
+<pin name="STCP" x="12.7" y="0" length="short" rot="R180"/>
+<pin name="__OE_" x="12.7" y="2.54" length="short" rot="R180"/>
+<pin name="DS" x="12.7" y="5.08" length="short" rot="R180"/>
+<pin name="Q0" x="12.7" y="7.62" length="short" rot="R180"/>
+<pin name="VCC" x="12.7" y="10.16" length="short" rot="R180"/>
+<text x="-10.16" y="14.48" size="1.778" layer="95">&gt;NAME</text>
+<text x="-10.16" y="16.51" size="1.778" layer="96">&gt;VALUE</text>
+</symbol>
+<symbol name="CH32V4X7VET6_LCSC">
+<wire x1="-26.67" y1="73.66" x2="26.67" y2="73.66" width="0.254" layer="94"/>
+<wire x1="26.67" y1="73.66" x2="26.67" y2="-76.2" width="0.254" layer="94"/>
+<wire x1="26.67" y1="-76.2" x2="-26.67" y2="-76.2" width="0.254" layer="94"/>
+<wire x1="-26.67" y1="-76.2" x2="-26.67" y2="73.66" width="0.254" layer="94"/>
+<circle x="-25.4" y="72.39" radius="0.38" width="0.254" layer="94"/>
+<pin name="OSC_IN" x="-29.21" y="59.69" length="short"/>
+<pin name="OSC_OUT" x="-29.21" y="57.15" length="short"/>
+<pin name="VREF+" x="-29.21" y="49.53" length="short"/>
+<pin name="VREF-" x="-29.21" y="46.99" length="short"/>
+<pin name="NRST" x="-29.21" y="39.37" length="short"/>
+<pin name="VBAT" x="-29.21" y="36.83" length="short"/>
+<pin name="MDIRN" x="-29.21" y="29.21" length="short"/>
+<pin name="MDIRP" x="-29.21" y="26.67" length="short"/>
+<pin name="MDITN" x="-29.21" y="24.13" length="short"/>
+<pin name="MDITP" x="-29.21" y="21.59" length="short"/>
+<pin name="PE0" x="-29.21" y="13.97" length="short"/>
+<pin name="PE1" x="-29.21" y="11.43" length="short"/>
+<pin name="PE2" x="-29.21" y="8.89" length="short"/>
+<pin name="PE3" x="-29.21" y="6.35" length="short"/>
+<pin name="PE4" x="-29.21" y="3.81" length="short"/>
+<pin name="PE5" x="-29.21" y="1.27" length="short"/>
+<pin name="PE6" x="-29.21" y="-1.27" length="short"/>
+<pin name="VDD18" x="-29.21" y="-3.81" length="short" direction="pas"/>
+<pin name="PE8_LED0" x="-29.21" y="-6.35" length="short"/>
+<pin name="PE9_LED1" x="-29.21" y="-8.89" length="short"/>
+<pin name="PE10" x="-29.21" y="-11.43" length="short"/>
+<pin name="PE11" x="-29.21" y="-13.97" length="short"/>
+<pin name="PE12_BOOT0" x="-29.21" y="-16.51" length="short"/>
+<pin name="PA0_WKUP_ADC0" x="-29.21" y="-24.13" length="short"/>
+<pin name="PA1_ADC1" x="-29.21" y="-26.67" length="short"/>
+<pin name="PA2_ADC2" x="-29.21" y="-29.21" length="short"/>
+<pin name="PA3_ADC3" x="-29.21" y="-31.75" length="short"/>
+<pin name="PA4_ADC4_DAC0" x="-29.21" y="-34.29" length="short"/>
+<pin name="PA5_ADC5_DAC1" x="-29.21" y="-36.83" length="short"/>
+<pin name="PA6_ADC6" x="-29.21" y="-39.37" length="short"/>
+<pin name="PA7_ADC7" x="-29.21" y="-41.91" length="short"/>
+<pin name="PA8" x="-29.21" y="-44.45" length="short"/>
+<pin name="PA9" x="-29.21" y="-46.99" length="short"/>
+<pin name="PA10" x="-29.21" y="-49.53" length="short"/>
+<pin name="PA11_USB1DM" x="-29.21" y="-52.07" length="short"/>
+<pin name="PA12_USB1DP" x="-29.21" y="-54.61" length="short"/>
+<pin name="PA13_SWDIO" x="-29.21" y="-57.15" length="short"/>
+<pin name="PA14_SWCLK" x="-29.21" y="-59.69" length="short"/>
+<pin name="PA15" x="-29.21" y="-62.23" length="short"/>
+<pin name="PD15_LED1_" x="29.21" y="-66.04" length="short" rot="R180"/>
+<pin name="PD14_LED0_" x="29.21" y="-63.5" length="short" rot="R180"/>
+<pin name="PD13" x="29.21" y="-60.96" length="short" rot="R180"/>
+<pin name="PD12" x="29.21" y="-58.42" length="short" rot="R180"/>
+<pin name="PD11" x="29.21" y="-55.88" length="short" rot="R180"/>
+<pin name="PD10" x="29.21" y="-53.34" length="short" rot="R180"/>
+<pin name="PD9" x="29.21" y="-50.8" length="short" rot="R180"/>
+<pin name="PD8" x="29.21" y="-48.26" length="short" rot="R180"/>
+<pin name="PD7" x="29.21" y="-45.72" length="short" rot="R180"/>
+<pin name="PD6" x="29.21" y="-43.18" length="short" rot="R180"/>
+<pin name="PD5" x="29.21" y="-40.64" length="short" rot="R180"/>
+<pin name="PD4" x="29.21" y="-38.1" length="short" rot="R180"/>
+<pin name="PD3" x="29.21" y="-35.56" length="short" rot="R180"/>
+<pin name="PD2" x="29.21" y="-33.02" length="short" rot="R180"/>
+<pin name="PD1" x="29.21" y="-30.48" length="short" rot="R180"/>
+<pin name="PD0" x="29.21" y="-27.94" length="short" rot="R180"/>
+<pin name="PC15_OSC32OUT" x="29.21" y="-20.32" length="short" rot="R180"/>
+<pin name="PC14_OSC32IN" x="29.21" y="-17.78" length="short" rot="R180"/>
+<pin name="PC13_TAMPER-RTC" x="29.21" y="-15.24" length="short" rot="R180"/>
+<pin name="PC12" x="29.21" y="-12.7" length="short" rot="R180"/>
+<pin name="PC11" x="29.21" y="-10.16" length="short" rot="R180"/>
+<pin name="PC10" x="29.21" y="-7.62" length="short" rot="R180"/>
+<pin name="PC9" x="29.21" y="-5.08" length="short" rot="R180"/>
+<pin name="PC8" x="29.21" y="-2.54" length="short" rot="R180"/>
+<pin name="PC7" x="29.21" y="0" length="short" rot="R180"/>
+<pin name="PC6" x="29.21" y="2.54" length="short" rot="R180"/>
+<pin name="PC5_ADC15" x="29.21" y="5.08" length="short" rot="R180"/>
+<pin name="PC4_ADC14" x="29.21" y="7.62" length="short" rot="R180"/>
+<pin name="PC3_ADC13" x="29.21" y="10.16" length="short" rot="R180"/>
+<pin name="PC2_ADC12" x="29.21" y="12.7" length="short" rot="R180"/>
+<pin name="PC1_ADC11" x="29.21" y="15.24" length="short" rot="R180"/>
+<pin name="PC0_ADC10" x="29.21" y="17.78" length="short" rot="R180"/>
+<pin name="PB15" x="29.21" y="25.4" length="short" rot="R180"/>
+<pin name="PB14" x="29.21" y="27.94" length="short" rot="R180"/>
+<pin name="PB13" x="29.21" y="30.48" length="short" rot="R180"/>
+<pin name="PB12" x="29.21" y="33.02" length="short" rot="R180"/>
+<pin name="PB11" x="29.21" y="35.56" length="short" rot="R180"/>
+<pin name="PB10" x="29.21" y="38.1" length="short" rot="R180"/>
+<pin name="PB9" x="29.21" y="40.64" length="short" rot="R180"/>
+<pin name="PB8" x="29.21" y="43.18" length="short" rot="R180"/>
+<pin name="PB7_USB2DP" x="29.21" y="45.72" length="short" rot="R180"/>
+<pin name="PB6_USB2DM" x="29.21" y="48.26" length="short" rot="R180"/>
+<pin name="PB5" x="29.21" y="50.8" length="short" rot="R180"/>
+<pin name="PB4" x="29.21" y="53.34" length="short" rot="R180"/>
+<pin name="PB3" x="29.21" y="55.88" length="short" rot="R180"/>
+<pin name="PB2_BOOT1" x="29.21" y="58.42" length="short" rot="R180"/>
+<pin name="PB1_ADC9" x="29.21" y="60.96" length="short" rot="R180"/>
+<pin name="PB0_ADC8" x="29.21" y="63.5" length="short" rot="R180"/>
+<pin name="VSS_10" x="-6.35" y="-78.74" length="short" rot="R90"/>
+<pin name="VSS_27" x="-3.81" y="-78.74" length="short" rot="R90"/>
+<pin name="VSS_41" x="-1.27" y="-78.74" length="short" rot="R90"/>
+<pin name="VSS_47" x="1.27" y="-78.74" length="short" rot="R90"/>
+<pin name="VSS_99" x="3.81" y="-78.74" length="short" rot="R90"/>
+<pin name="VSSA" x="6.35" y="-78.74" length="short" rot="R90"/>
+<pin name="VDDK" x="7.62" y="76.2" length="short" rot="R270"/>
+<pin name="VDDA" x="5.08" y="76.2" length="short" rot="R270"/>
+<pin name="VDD_100" x="2.54" y="76.2" length="short" rot="R270"/>
+<pin name="VDD_75" x="0" y="76.2" length="short" rot="R270"/>
+<pin name="VDD_46" x="-2.54" y="76.2" length="short" rot="R270"/>
+<pin name="VDD_28" x="-5.08" y="76.2" length="short" rot="R270"/>
+<pin name="VDD_11" x="-7.62" y="76.2" length="short" rot="R270"/>
+<text x="0" y="75.66" size="1.27" layer="95">&gt;NAME</text>
+<text x="0" y="77.66" size="1.27" layer="96">&gt;VALUE</text>
+</symbol>
+<symbol name="GS2022CB-G_LCSC">
+<wire x1="7.62" y1="-8.64" x2="7.62" y2="-10.16" width="0.254" layer="94"/>
+<wire x1="27.94" y1="7.87" x2="30.48" y2="7.87" width="0.254" layer="94"/>
+<wire x1="30.48" y1="7.87" x2="30.48" y2="-8.64" width="0.254" layer="94"/>
+<wire x1="30.48" y1="-8.64" x2="7.62" y2="-8.64" width="0.254" layer="94"/>
+<wire x1="29.46" y1="2.03" x2="31.5" y2="2.03" width="0.254" layer="94"/>
+<wire x1="31.5" y1="2.03" x2="30.48" y2="3.81" width="0.254" layer="94"/>
+<wire x1="30.48" y1="3.81" x2="29.46" y2="2.03" width="0.254" layer="94"/>
+<wire x1="29.72" y1="3.81" x2="31.24" y2="3.81" width="0.254" layer="94"/>
+<wire x1="5.08" y1="7.87" x2="7.62" y2="7.87" width="0.254" layer="94"/>
+<wire x1="7.62" y1="7.87" x2="7.62" y2="-8.64" width="0.254" layer="94"/>
+<wire x1="6.86" y1="3.81" x2="8.38" y2="3.81" width="0.254" layer="94"/>
+<wire x1="6.6" y1="2.03" x2="8.64" y2="2.03" width="0.254" layer="94"/>
+<wire x1="8.64" y1="2.03" x2="7.62" y2="3.81" width="0.254" layer="94"/>
+<wire x1="7.62" y1="3.81" x2="6.6" y2="2.03" width="0.254" layer="94"/>
+<wire x1="12.7" y1="7.87" x2="27.94" y2="7.87" width="0.254" layer="94"/>
+<wire x1="-10.16" y1="7.87" x2="-10.16" y2="-2.29" width="0.254" layer="94"/>
+<wire x1="-10.16" y1="-2.29" x2="-10.16" y2="-9.91" width="0.254" layer="94"/>
+<wire x1="-11.18" y1="2.03" x2="-9.14" y2="2.03" width="0.254" layer="94"/>
+<wire x1="-9.14" y1="2.03" x2="-10.16" y2="3.81" width="0.254" layer="94"/>
+<wire x1="-10.16" y1="3.81" x2="-11.18" y2="2.03" width="0.254" layer="94"/>
+<wire x1="-10.92" y1="3.81" x2="-9.4" y2="3.81" width="0.254" layer="94"/>
+<wire x1="-8.38" y1="3.81" x2="-6.86" y2="3.81" width="0.254" layer="94"/>
+<wire x1="-8.64" y1="2.03" x2="-6.6" y2="2.03" width="0.254" layer="94"/>
+<wire x1="-6.6" y1="2.03" x2="-7.62" y2="3.81" width="0.254" layer="94"/>
+<wire x1="-7.62" y1="3.81" x2="-8.64" y2="2.03" width="0.254" layer="94"/>
+<wire x1="-7.62" y1="7.87" x2="-7.62" y2="-2.29" width="0.254" layer="94"/>
+<wire x1="-7.62" y1="-2.29" x2="-7.62" y2="-9.91" width="0.254" layer="94"/>
+<wire x1="-5.84" y1="3.81" x2="-4.32" y2="3.81" width="0.254" layer="94"/>
+<wire x1="-6.1" y1="2.03" x2="-4.06" y2="2.03" width="0.254" layer="94"/>
+<wire x1="-4.06" y1="2.03" x2="-5.08" y2="3.81" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="3.81" x2="-6.1" y2="2.03" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="7.87" x2="-5.08" y2="-2.29" width="0.254" layer="94"/>
+<wire x1="-5.08" y1="-2.29" x2="-5.08" y2="-9.91" width="0.254" layer="94"/>
+<wire x1="-3.3" y1="3.81" x2="-1.78" y2="3.81" width="0.254" layer="94"/>
+<wire x1="-3.56" y1="2.03" x2="-1.52" y2="2.03" width="0.254" layer="94"/>
+<wire x1="-1.52" y1="2.03" x2="-2.54" y2="3.81" width="0.254" layer="94"/>
+<wire x1="-2.54" y1="3.81" x2="-3.56" y2="2.03" width="0.254" layer="94"/>
+<wire x1="-2.54" y1="7.87" x2="-2.54" y2="-2.29" width="0.254" layer="94"/>
+<wire x1="-2.54" y1="-2.29" x2="-2.54" y2="-9.91" width="0.254" layer="94"/>
+<wire x1="5.08" y1="7.87" x2="5.08" y2="-2.29" width="0.254" layer="94"/>
+<wire x1="5.08" y1="-2.29" x2="5.08" y2="-9.91" width="0.254" layer="94"/>
+<wire x1="4.06" y1="2.03" x2="6.1" y2="2.03" width="0.254" layer="94"/>
+<wire x1="6.1" y1="2.03" x2="5.08" y2="3.81" width="0.254" layer="94"/>
+<wire x1="5.08" y1="3.81" x2="4.06" y2="2.03" width="0.254" layer="94"/>
+<wire x1="4.32" y1="3.81" x2="5.84" y2="3.81" width="0.254" layer="94"/>
+<wire x1="2.54" y1="7.87" x2="2.54" y2="-2.29" width="0.254" layer="94"/>
+<wire x1="2.54" y1="-2.29" x2="2.54" y2="-9.91" width="0.254" layer="94"/>
+<wire x1="1.52" y1="2.03" x2="3.56" y2="2.03" width="0.254" layer="94"/>
+<wire x1="3.56" y1="2.03" x2="2.54" y2="3.81" width="0.254" layer="94"/>
+<wire x1="2.54" y1="3.81" x2="1.52" y2="2.03" width="0.254" layer="94"/>
+<wire x1="1.78" y1="3.81" x2="3.3" y2="3.81" width="0.254" layer="94"/>
+<wire x1="-0.76" y1="3.81" x2="0.76" y2="3.81" width="0.254" layer="94"/>
+<wire x1="-1.02" y1="2.03" x2="1.02" y2="2.03" width="0.254" layer="94"/>
+<wire x1="1.02" y1="2.03" x2="0" y2="3.81" width="0.254" layer="94"/>
+<wire x1="0" y1="3.81" x2="-1.02" y2="2.03" width="0.254" layer="94"/>
+<wire x1="0" y1="7.87" x2="0" y2="-2.29" width="0.254" layer="94"/>
+<wire x1="0" y1="-2.29" x2="0" y2="-9.91" width="0.254" layer="94"/>
+<wire x1="-10.16" y1="7.87" x2="5.08" y2="7.87" width="0.254" layer="94"/>
+<wire x1="-2.54" y1="7.87" x2="-2.54" y2="10.41" width="0.254" layer="94"/>
+<wire x1="20.32" y1="7.87" x2="20.32" y2="10.41" width="0.254" layer="94"/>
+<wire x1="22.86" y1="7.87" x2="22.86" y2="-2.29" width="0.254" layer="94"/>
+<wire x1="22.86" y1="-2.29" x2="22.86" y2="-2.29" width="0.254" layer="94"/>
+<wire x1="21.84" y1="2.03" x2="23.88" y2="2.03" width="0.254" layer="94"/>
+<wire x1="23.88" y1="2.03" x2="22.86" y2="3.81" width="0.254" layer="94"/>
+<wire x1="22.86" y1="3.81" x2="21.84" y2="2.03" width="0.254" layer="94"/>
+<wire x1="22.1" y1="3.81" x2="23.62" y2="3.81" width="0.254" layer="94"/>
+<wire x1="24.64" y1="3.81" x2="26.16" y2="3.81" width="0.254" layer="94"/>
+<wire x1="24.38" y1="2.03" x2="26.42" y2="2.03" width="0.254" layer="94"/>
+<wire x1="26.42" y1="2.03" x2="25.4" y2="3.81" width="0.254" layer="94"/>
+<wire x1="25.4" y1="3.81" x2="24.38" y2="2.03" width="0.254" layer="94"/>
+<wire x1="25.4" y1="7.87" x2="25.4" y2="-2.29" width="0.254" layer="94"/>
+<wire x1="25.4" y1="-2.29" x2="25.4" y2="-2.29" width="0.254" layer="94"/>
+<wire x1="27.18" y1="3.81" x2="28.7" y2="3.81" width="0.254" layer="94"/>
+<wire x1="26.92" y1="2.03" x2="28.96" y2="2.03" width="0.254" layer="94"/>
+<wire x1="28.96" y1="2.03" x2="27.94" y2="3.81" width="0.254" layer="94"/>
+<wire x1="27.94" y1="3.81" x2="26.92" y2="2.03" width="0.254" layer="94"/>
+<wire x1="27.94" y1="7.87" x2="27.94" y2="-2.29" width="0.254" layer="94"/>
+<wire x1="20.32" y1="7.87" x2="20.32" y2="-2.29" width="0.254" layer="94"/>
+<wire x1="20.32" y1="-2.29" x2="20.32" y2="-2.29" width="0.254" layer="94"/>
+<wire x1="19.3" y1="2.03" x2="21.34" y2="2.03" width="0.254" layer="94"/>
+<wire x1="21.34" y1="2.03" x2="20.32" y2="3.81" width="0.254" layer="94"/>
+<wire x1="20.32" y1="3.81" x2="19.3" y2="2.03" width="0.254" layer="94"/>
+<wire x1="19.56" y1="3.81" x2="21.08" y2="3.81" width="0.254" layer="94"/>
+<wire x1="17.78" y1="7.87" x2="17.78" y2="-2.29" width="0.254" layer="94"/>
+<wire x1="17.78" y1="-2.29" x2="17.78" y2="-2.29" width="0.254" layer="94"/>
+<wire x1="16.76" y1="2.03" x2="18.8" y2="2.03" width="0.254" layer="94"/>
+<wire x1="18.8" y1="2.03" x2="17.78" y2="3.81" width="0.254" layer="94"/>
+<wire x1="17.78" y1="3.81" x2="16.76" y2="2.03" width="0.254" layer="94"/>
+<wire x1="17.02" y1="3.81" x2="18.54" y2="3.81" width="0.254" layer="94"/>
+<wire x1="15.24" y1="7.87" x2="15.24" y2="-2.29" width="0.254" layer="94"/>
+<wire x1="15.24" y1="-2.29" x2="15.24" y2="-2.29" width="0.254" layer="94"/>
+<wire x1="14.22" y1="2.03" x2="16.26" y2="2.03" width="0.254" layer="94"/>
+<wire x1="16.26" y1="2.03" x2="15.24" y2="3.81" width="0.254" layer="94"/>
+<wire x1="15.24" y1="3.81" x2="14.22" y2="2.03" width="0.254" layer="94"/>
+<wire x1="14.48" y1="3.81" x2="16" y2="3.81" width="0.254" layer="94"/>
+<wire x1="11.94" y1="3.81" x2="13.46" y2="3.81" width="0.254" layer="94"/>
+<wire x1="11.68" y1="2.03" x2="13.72" y2="2.03" width="0.254" layer="94"/>
+<wire x1="13.72" y1="2.03" x2="12.7" y2="3.81" width="0.254" layer="94"/>
+<wire x1="12.7" y1="3.81" x2="11.68" y2="2.03" width="0.254" layer="94"/>
+<wire x1="12.7" y1="7.87" x2="12.7" y2="-2.29" width="0.254" layer="94"/>
+<wire x1="12.7" y1="-2.29" x2="12.7" y2="-2.29" width="0.254" layer="94"/>
+<wire x1="12.7" y1="-2.29" x2="-10.16" y2="-2.29" width="0.254" layer="94"/>
+<wire x1="15.24" y1="-2.29" x2="15.24" y2="-3.05" width="0.254" layer="94"/>
+<wire x1="15.24" y1="-3.05" x2="-7.62" y2="-3.05" width="0.254" layer="94"/>
+<wire x1="17.78" y1="-2.29" x2="17.78" y2="-3.81" width="0.254" layer="94"/>
+<wire x1="17.78" y1="-3.81" x2="-5.08" y2="-3.81" width="0.254" layer="94"/>
+<wire x1="20.32" y1="-2.29" x2="20.32" y2="-4.57" width="0.254" layer="94"/>
+<wire x1="20.32" y1="-4.57" x2="20.32" y2="-4.83" width="0.254" layer="94"/>
+<wire x1="20.32" y1="-4.83" x2="-2.54" y2="-4.83" width="0.254" layer="94"/>
+<wire x1="22.86" y1="-2.29" x2="22.86" y2="-5.59" width="0.254" layer="94"/>
+<wire x1="22.86" y1="-5.59" x2="0" y2="-5.59" width="0.254" layer="94"/>
+<wire x1="25.4" y1="-2.29" x2="25.4" y2="-6.35" width="0.254" layer="94"/>
+<wire x1="25.4" y1="-6.35" x2="2.54" y2="-6.35" width="0.254" layer="94"/>
+<wire x1="27.94" y1="-2.29" x2="27.94" y2="-7.37" width="0.254" layer="94"/>
+<wire x1="27.94" y1="-7.37" x2="5.08" y2="-7.37" width="0.254" layer="94"/>
+<circle x="30.48" y="-8.64" radius="0.25" width="0.254" layer="94"/>
+<circle x="7.62" y="-8.64" radius="0.25" width="0.254" layer="94"/>
+<circle x="27.94" y="-7.37" radius="0.25" width="0.254" layer="94"/>
+<circle x="25.4" y="-6.35" radius="0.25" width="0.254" layer="94"/>
+<circle x="22.86" y="-5.59" radius="0.25" width="0.254" layer="94"/>
+<circle x="20.32" y="-4.83" radius="0.25" width="0.254" layer="94"/>
+<circle x="17.78" y="-3.81" radius="0.25" width="0.254" layer="94"/>
+<circle x="15.24" y="-3.05" radius="0.25" width="0.254" layer="94"/>
+<circle x="12.7" y="-2.29" radius="0.25" width="0.254" layer="94"/>
+<circle x="-10.16" y="-2.29" radius="0.25" width="0.254" layer="94"/>
+<circle x="-7.62" y="-3.05" radius="0.25" width="0.254" layer="94"/>
+<circle x="-5.08" y="-3.81" radius="0.25" width="0.254" layer="94"/>
+<circle x="-2.54" y="-4.83" radius="0.25" width="0.254" layer="94"/>
+<circle x="0" y="-5.59" radius="0.25" width="0.254" layer="94"/>
+<circle x="2.54" y="-6.35" radius="0.25" width="0.254" layer="94"/>
+<circle x="5.08" y="-7.37" radius="0.25" width="0.254" layer="94"/>
+<pin name="2" x="7.62" y="-12.7" length="short" direction="pas" rot="R90"/>
+<pin name="6" x="-2.54" y="-12.7" length="short" direction="pas" rot="R90"/>
+<pin name="5" x="20.32" y="12.7" length="short" direction="pas" rot="R270"/>
+<pin name="3" x="-10.16" y="-12.7" length="short" direction="pas" rot="R90"/>
+<pin name="4" x="2.54" y="-12.7" length="short" direction="pas" rot="R90"/>
+<pin name="8" x="-5.08" y="-12.7" length="short" direction="pas" rot="R90"/>
+<pin name="7" x="0" y="-12.7" length="short" direction="pas" rot="R90"/>
+<pin name="9" x="-7.62" y="-12.7" length="short" direction="pas" rot="R90"/>
+<pin name="10" x="-2.54" y="12.7" length="short" direction="pas" rot="R270"/>
+<pin name="1" x="5.08" y="-12.7" length="short" direction="pas" rot="R90"/>
+<text x="8.89" y="12.41" size="1.27" layer="95">&gt;NAME</text>
+<text x="8.89" y="14.41" size="1.27" layer="96">&gt;VALUE</text>
 </symbol>
 </symbols>
 <devicesets>
@@ -23168,6 +23766,243 @@
 <attribute name="PARTNO" value="BAT-HLD-001" constant="no"/>
 <attribute name="PRICING_1000" value="$0.5094/unit @ 1000" constant="no"/>
 <attribute name="PRICING_50" value="$0.6721/unit @ 50" constant="no"/>
+</technology>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="74HCT595D_118_LCSC" prefix="U">
+<description>&lt;b&gt;Description:&lt;/b&gt; 4.5V~5.5V 1 6mA 25ns@4.5V,50pF Serial-to-Serial or Parallel SO-16 Shift Registers RoHS&lt;br/&gt;&lt;b&gt;Manufacturer:&lt;/b&gt; Nexperia&lt;br/&gt;&lt;b&gt;MPN:&lt;/b&gt; 74HCT595D,118&lt;br/&gt;&lt;b&gt;LCSC Part:&lt;/b&gt; C282339&lt;br/&gt;&lt;b&gt;Category:&lt;/b&gt; Shift Registers&lt;br/&gt;&lt;b&gt;Datasheet:&lt;/b&gt; https://datasheet.lcsc.com/datasheet/pdf/a010531f03b3cd52f281e9270a37554f.pdf?productCode=C282339</description>
+<gates>
+<gate name="G$1" symbol="74HCT595D_118_LCSC" x="0" y="0"/>
+</gates>
+<devices>
+<device name="" package="SOIC-16_L9.9-W3.9-P1.27-LS6.0-BL">
+<connects>
+<connect gate="G$1" pin="DS" pad="14"/>
+<connect gate="G$1" pin="GND" pad="8"/>
+<connect gate="G$1" pin="Q0" pad="15"/>
+<connect gate="G$1" pin="Q1" pad="1"/>
+<connect gate="G$1" pin="Q2" pad="2"/>
+<connect gate="G$1" pin="Q3" pad="3"/>
+<connect gate="G$1" pin="Q4" pad="4"/>
+<connect gate="G$1" pin="Q5" pad="5"/>
+<connect gate="G$1" pin="Q6" pad="6"/>
+<connect gate="G$1" pin="Q7" pad="7"/>
+<connect gate="G$1" pin="Q7S" pad="9"/>
+<connect gate="G$1" pin="SHCP" pad="11"/>
+<connect gate="G$1" pin="STCP" pad="12"/>
+<connect gate="G$1" pin="VCC" pad="16"/>
+<connect gate="G$1" pin="__MR_" pad="10"/>
+<connect gate="G$1" pin="__OE_" pad="13"/>
+</connects>
+<technologies>
+<technology name="">
+<attribute name="CATEGORY" value="Shift Registers" constant="no"/>
+<attribute name="CURRENT_OUTPUT_HIGH_IOH" value="6mA" constant="no"/>
+<attribute name="CURRENT_OUTPUT_LOW_IOL" value="6mA" constant="no"/>
+<attribute name="DATASHEET" value="https://datasheet.lcsc.com/datasheet/pdf/a010531f03b3cd52f281e9270a37554f.pdf?productCode=C282339" constant="no"/>
+<attribute name="DESCRIPTION" value="4.5V~5.5V 1 6mA 25ns@4.5V,50pF Serial-to-Serial or Parallel SO-16 Shift Registers RoHS" constant="no"/>
+<attribute name="FEATURES" value="Asynchronous clear function;Output enable" constant="no"/>
+<attribute name="FUNCTION" value="Serial-to-Serial or Parallel" constant="no"/>
+<attribute name="LCSC_PART" value="C282339" constant="no"/>
+<attribute name="LCSC_STOCK" value="4220" constant="no"/>
+<attribute name="MANUFACTURER" value="Nexperia" constant="no"/>
+<attribute name="MPN" value="74HCT595D,118" constant="no"/>
+<attribute name="NUMBER_OF_ELEMENTS" value="1" constant="no"/>
+<attribute name="OPERATING_TEMPERATURE" value="-40℃~+125℃" constant="no"/>
+<attribute name="OUTPUT_CURRENT" value="6mA" constant="no"/>
+<attribute name="OUTPUT_TYPE" value="Tri-State" constant="no"/>
+<attribute name="PARTNO" value="74HCT595D,118" constant="no"/>
+<attribute name="PD_POWER_DISSIPATION" value="500mW" constant="no"/>
+<attribute name="PRICING_1000" value="$0.1287/unit @ 1000" constant="no"/>
+<attribute name="PRICING_50" value="$0.1692/unit @ 50" constant="no"/>
+<attribute name="PROPAGATION_DELAY" value="25ns@4.5V,50pF" constant="no"/>
+<attribute name="SERIES" value="74HCT" constant="no"/>
+<attribute name="VOLTAGE_SUPPLY" value="4.5V~5.5V" constant="no"/>
+</technology>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="CH32V4*7VET6_LCSC" prefix="U">
+<description>WCH CH32V467VET6 / CH32V407VET6, LQFP-100. Pin 48 is VDD18 on V467 (fit R37), PE7 on V407 (omit R37).</description>
+<gates>
+<gate name="G$1" symbol="CH32V4X7VET6_LCSC" x="0" y="0"/>
+</gates>
+<devices>
+<device name="" package="LQFP-100_L14.0-W14.0-P0.50-LS16.0-TL_1">
+<connects>
+<connect gate="G$1" pin="MDIRN" pad="42"/>
+<connect gate="G$1" pin="MDIRP" pad="43"/>
+<connect gate="G$1" pin="MDITN" pad="44"/>
+<connect gate="G$1" pin="MDITP" pad="45"/>
+<connect gate="G$1" pin="NRST" pad="14"/>
+<connect gate="G$1" pin="OSC_IN" pad="12"/>
+<connect gate="G$1" pin="OSC_OUT" pad="13"/>
+<connect gate="G$1" pin="PA0_WKUP_ADC0" pad="23"/>
+<connect gate="G$1" pin="PA10" pad="69"/>
+<connect gate="G$1" pin="PA11_USB1DM" pad="70"/>
+<connect gate="G$1" pin="PA12_USB1DP" pad="71"/>
+<connect gate="G$1" pin="PA13_SWDIO" pad="72"/>
+<connect gate="G$1" pin="PA14_SWCLK" pad="76"/>
+<connect gate="G$1" pin="PA15" pad="77"/>
+<connect gate="G$1" pin="PA1_ADC1" pad="24"/>
+<connect gate="G$1" pin="PA2_ADC2" pad="25"/>
+<connect gate="G$1" pin="PA3_ADC3" pad="26"/>
+<connect gate="G$1" pin="PA4_ADC4_DAC0" pad="29"/>
+<connect gate="G$1" pin="PA5_ADC5_DAC1" pad="30"/>
+<connect gate="G$1" pin="PA6_ADC6" pad="31"/>
+<connect gate="G$1" pin="PA7_ADC7" pad="32"/>
+<connect gate="G$1" pin="PA8" pad="67"/>
+<connect gate="G$1" pin="PA9" pad="68"/>
+<connect gate="G$1" pin="PB0_ADC8" pad="35"/>
+<connect gate="G$1" pin="PB10" pad="49"/>
+<connect gate="G$1" pin="PB11" pad="50"/>
+<connect gate="G$1" pin="PB12" pad="52"/>
+<connect gate="G$1" pin="PB13" pad="53"/>
+<connect gate="G$1" pin="PB14" pad="54"/>
+<connect gate="G$1" pin="PB15" pad="55"/>
+<connect gate="G$1" pin="PB1_ADC9" pad="36"/>
+<connect gate="G$1" pin="PB2_BOOT1" pad="37"/>
+<connect gate="G$1" pin="PB3" pad="89"/>
+<connect gate="G$1" pin="PB4" pad="90"/>
+<connect gate="G$1" pin="PB5" pad="91"/>
+<connect gate="G$1" pin="PB6_USB2DM" pad="92"/>
+<connect gate="G$1" pin="PB7_USB2DP" pad="93"/>
+<connect gate="G$1" pin="PB8" pad="95"/>
+<connect gate="G$1" pin="PB9" pad="96"/>
+<connect gate="G$1" pin="PC0_ADC10" pad="15"/>
+<connect gate="G$1" pin="PC10" pad="78"/>
+<connect gate="G$1" pin="PC11" pad="79"/>
+<connect gate="G$1" pin="PC12" pad="80"/>
+<connect gate="G$1" pin="PC13_TAMPER-RTC" pad="7"/>
+<connect gate="G$1" pin="PC14_OSC32IN" pad="8"/>
+<connect gate="G$1" pin="PC15_OSC32OUT" pad="9"/>
+<connect gate="G$1" pin="PC1_ADC11" pad="16"/>
+<connect gate="G$1" pin="PC2_ADC12" pad="17"/>
+<connect gate="G$1" pin="PC3_ADC13" pad="18"/>
+<connect gate="G$1" pin="PC4_ADC14" pad="33"/>
+<connect gate="G$1" pin="PC5_ADC15" pad="34"/>
+<connect gate="G$1" pin="PC6" pad="63"/>
+<connect gate="G$1" pin="PC7" pad="64"/>
+<connect gate="G$1" pin="PC8" pad="65"/>
+<connect gate="G$1" pin="PC9" pad="66"/>
+<connect gate="G$1" pin="PD0" pad="81"/>
+<connect gate="G$1" pin="PD1" pad="82"/>
+<connect gate="G$1" pin="PD10" pad="57"/>
+<connect gate="G$1" pin="PD11" pad="58"/>
+<connect gate="G$1" pin="PD12" pad="59"/>
+<connect gate="G$1" pin="PD13" pad="60"/>
+<connect gate="G$1" pin="PD14_LED0_" pad="61"/>
+<connect gate="G$1" pin="PD15_LED1_" pad="62"/>
+<connect gate="G$1" pin="PD2" pad="83"/>
+<connect gate="G$1" pin="PD3" pad="84"/>
+<connect gate="G$1" pin="PD4" pad="85"/>
+<connect gate="G$1" pin="PD5" pad="86"/>
+<connect gate="G$1" pin="PD6" pad="87"/>
+<connect gate="G$1" pin="PD7" pad="88"/>
+<connect gate="G$1" pin="PD8" pad="51"/>
+<connect gate="G$1" pin="PD9" pad="56"/>
+<connect gate="G$1" pin="PE0" pad="97"/>
+<connect gate="G$1" pin="PE1" pad="98"/>
+<connect gate="G$1" pin="PE10" pad="73"/>
+<connect gate="G$1" pin="PE11" pad="74"/>
+<connect gate="G$1" pin="PE12_BOOT0" pad="94"/>
+<connect gate="G$1" pin="PE2" pad="1"/>
+<connect gate="G$1" pin="PE3" pad="2"/>
+<connect gate="G$1" pin="PE4" pad="3"/>
+<connect gate="G$1" pin="PE5" pad="4"/>
+<connect gate="G$1" pin="PE6" pad="5"/>
+<connect gate="G$1" pin="PE8_LED0" pad="38"/>
+<connect gate="G$1" pin="PE9_LED1" pad="39"/>
+<connect gate="G$1" pin="VBAT" pad="6"/>
+<connect gate="G$1" pin="VDD18" pad="48"/>
+<connect gate="G$1" pin="VDDA" pad="22"/>
+<connect gate="G$1" pin="VDDK" pad="40"/>
+<connect gate="G$1" pin="VDD_100" pad="100"/>
+<connect gate="G$1" pin="VDD_11" pad="11"/>
+<connect gate="G$1" pin="VDD_28" pad="28"/>
+<connect gate="G$1" pin="VDD_46" pad="46"/>
+<connect gate="G$1" pin="VDD_75" pad="75"/>
+<connect gate="G$1" pin="VREF+" pad="21"/>
+<connect gate="G$1" pin="VREF-" pad="20"/>
+<connect gate="G$1" pin="VSSA" pad="19"/>
+<connect gate="G$1" pin="VSS_10" pad="10"/>
+<connect gate="G$1" pin="VSS_27" pad="27"/>
+<connect gate="G$1" pin="VSS_41" pad="41"/>
+<connect gate="G$1" pin="VSS_47" pad="47"/>
+<connect gate="G$1" pin="VSS_99" pad="99"/>
+</connects>
+<technologies>
+<technology name="0">
+<attribute name="CATEGORY" value="Microcontrollers" constant="no"/>
+<attribute name="DATASHEET" value="https://datasheet.lcsc.com/datasheet/pdf/4bec96c9ef12ac4c2d1fe78e3be8baf3.pdf?productCode=C54937001" constant="no"/>
+<attribute name="DESCRIPTION" value="LQFP-100(14x14) Microcontrollers " constant="no"/>
+<attribute name="LCSC_PART" value="C54937001" constant="no"/>
+<attribute name="LCSC_STOCK" value="149" constant="no"/>
+<attribute name="MANUFACTURER" value="WCH" constant="no"/>
+<attribute name="MPN" value="CH32V407VET6" constant="no"/>
+<attribute name="PARTNO" value="CH32V407VET6" constant="no"/>
+<attribute name="PRICING_1000" value="$1.429/unit @ 1000" constant="no"/>
+<attribute name="PRICING_50" value="$1.429/unit @ 50" constant="no"/>
+</technology>
+<technology name="6">
+<attribute name="CATEGORY" value="Microcontrollers" constant="no"/>
+<attribute name="DATASHEET" value="https://datasheet.lcsc.com/datasheet/pdf/c08acc7d76c632c8d294f3b6b73618f9.pdf?productCode=C55223288" constant="no"/>
+<attribute name="DESCRIPTION" value="CH32V467VET6 with integrated PSRAM, LQFP-100 (14x14)" constant="no"/>
+<attribute name="LCSC_PART" value="C55223288" constant="no"/>
+<attribute name="MANUFACTURER" value="WCH" constant="no"/>
+<attribute name="MPN" value="CH32V467VET6" constant="no"/>
+<attribute name="PARTNO" value="CH32V467VET6" constant="no"/>
+</technology>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="GS2022CB-G_LCSC" prefix="U">
+<description>&lt;b&gt;Description:&lt;/b&gt; Blue 2 100mW Common Cathode 0.2 SMD,12x10mm LED Character and Numeric RoHS&lt;br/&gt;&lt;b&gt;Manufacturer:&lt;/b&gt; Guangcai Display&lt;br/&gt;&lt;b&gt;MPN:&lt;/b&gt; GS2022CB-G&lt;br/&gt;&lt;b&gt;LCSC Part:&lt;/b&gt; C27636666&lt;br/&gt;&lt;b&gt;Category:&lt;/b&gt; LED Character and Numeric&lt;br/&gt;&lt;b&gt;Datasheet:&lt;/b&gt; https://datasheet.lcsc.com/datasheet/pdf/465da72a3859a576a8a5198772216584.pdf?productCode=C27636666</description>
+<gates>
+<gate name="G$1" symbol="GS2022CB-G_LCSC" x="0" y="0"/>
+</gates>
+<devices>
+<device name="" package="LED-SEG-SMD_10P-L12.0-W10.0-P2.54_GS2022AR-G">
+<connects>
+<connect gate="G$1" pin="1" pad="1"/>
+<connect gate="G$1" pin="10" pad="10"/>
+<connect gate="G$1" pin="2" pad="2"/>
+<connect gate="G$1" pin="3" pad="3"/>
+<connect gate="G$1" pin="4" pad="4"/>
+<connect gate="G$1" pin="5" pad="5"/>
+<connect gate="G$1" pin="6" pad="6"/>
+<connect gate="G$1" pin="7" pad="7"/>
+<connect gate="G$1" pin="8" pad="8"/>
+<connect gate="G$1" pin="9" pad="9"/>
+</connects>
+<technologies>
+<technology name="">
+<attribute name="CATEGORY" value="LED Character and Numeric" constant="no"/>
+<attribute name="DATASHEET" value="https://datasheet.lcsc.com/datasheet/pdf/465da72a3859a576a8a5198772216584.pdf?productCode=C27636666" constant="no"/>
+<attribute name="DESCRIPTION" value="Blue 2 100mW Common Cathode 0.2 SMD,12x10mm LED Character and Numeric RoHS" constant="no"/>
+<attribute name="DIGIT_ALPHA_SIZE_INCH" value="0.2" constant="no"/>
+<attribute name="DISPLAY_TYPE" value="7 Segment" constant="no"/>
+<attribute name="FORWARD_VOLTAGE_DROP" value="3V" constant="no"/>
+<attribute name="HEIGHT" value="3.2mm" constant="no"/>
+<attribute name="ILLUMINATION_COLOR" value="Blue" constant="no"/>
+<attribute name="LCSC_PART" value="C27636666" constant="no"/>
+<attribute name="LCSC_STOCK" value="1391" constant="no"/>
+<attribute name="LED_POLARITY" value="Common Cathode" constant="no"/>
+<attribute name="LENGTH" value="12mm" constant="no"/>
+<attribute name="LIGHT_INTENSITY" value="180mcd" constant="no"/>
+<attribute name="MANUFACTURER" value="Guangcai Display" constant="no"/>
+<attribute name="MPN" value="GS2022CB-G" constant="no"/>
+<attribute name="NUMBER_OF_CHARACTERS" value="2" constant="no"/>
+<attribute name="OPERATING_TEMPERATURE" value="-40℃~+85℃" constant="no"/>
+<attribute name="PARTNO" value="GS2022CB-G" constant="no"/>
+<attribute name="PD_POWER_DISSIPATION" value="100mW" constant="no"/>
+<attribute name="PRICING_1000" value="$0.5319/unit @ 1000" constant="no"/>
+<attribute name="PRICING_50" value="$0.7285/unit @ 50" constant="no"/>
+<attribute name="WIDTH" value="10mm" constant="no"/>
 </technology>
 </technologies>
 </device>

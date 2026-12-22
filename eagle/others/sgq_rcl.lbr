@@ -10441,7 +10441,7 @@ Source: http://products.nichicon.co.jp/en/pdf/XJA043/e-ud.pdf</description>
 <wire x1="2.032" y1="-1.016" x2="2.032" y2="1.016" width="0.0762" layer="21"/>
 <wire x1="2.032" y1="1.016" x2="-2.032" y2="1.016" width="0.0762" layer="21"/>
 </package>
-<package name="C0603" urn="urn:adsk.eagle:footprint:23123/1" locally_modified="yes">
+<package name="C0603">
 <description>&lt;b&gt;CAPACITOR&lt;/b&gt;</description>
 <wire x1="-1.473" y1="0.983" x2="1.473" y2="0.983" width="0.0508" layer="39"/>
 <wire x1="1.473" y1="0.983" x2="1.473" y2="-0.983" width="0.0508" layer="39"/>
@@ -10461,7 +10461,7 @@ Source: http://products.nichicon.co.jp/en/pdf/XJA043/e-ud.pdf</description>
 <wire x1="1.524" y1="-1.016" x2="-1.524" y2="-1.016" width="0.127" layer="21"/>
 <wire x1="-1.524" y1="-1.016" x2="-1.524" y2="1.016" width="0.127" layer="21"/>
 <wire x1="-1.284" y1="-0.762" x2="-0.684" y2="-0.762" width="0.127" layer="21"/>
-<wire x1="-0.984" y1="-0.462" x2="-0.984" y2="-1.062" width="0.127" layer="21"/>
+<wire x1="-0.984" y1="-0.67" x2="-0.984" y2="-1.062" width="0.127" layer="21"/>
 </package>
 <package name="C1310" urn="urn:adsk.eagle:footprint:23127/1">
 <description>&lt;b&gt;CAPACITOR&lt;/b&gt;</description>

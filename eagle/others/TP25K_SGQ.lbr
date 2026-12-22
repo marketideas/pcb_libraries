@@ -375,9 +375,9 @@
 <wire x1="-8.3" y1="-2.9" x2="8.3" y2="-2.9" width="0.1" layer="51"/>
 </package>
 <package name="TP25_OUTLINE_NOHOLES">
-<wire x1="-11.4" y1="8.9" x2="11.5" y2="8.9" width="0.127" layer="21"/>
+<wire x1="-11.4" y1="8.9" x2="11.5" y2="8.9" width="0.127" layer="51"/>
 <wire x1="11.5" y1="8.9" x2="11.5" y2="-8.9" width="0.127" layer="21"/>
-<wire x1="11.5" y1="-8.9" x2="-11.4" y2="-8.9" width="0.127" layer="21"/>
+<wire x1="11.5" y1="-8.9" x2="-11.4" y2="-8.9" width="0.127" layer="51"/>
 <wire x1="-11.4" y1="-8.9" x2="-11.4" y2="8.9" width="0.127" layer="21"/>
 <dimension x1="-9.5" y1="7" x2="-9.5" y2="-7" x3="-9.5" y3="0" textsize="1.27" layer="48" dtype="horizontal"/>
 <dimension x1="-9.5" y1="-9.4" x2="9.5" y2="-9.4" x3="0" y3="-9.4" textsize="1.27" layer="48"/>

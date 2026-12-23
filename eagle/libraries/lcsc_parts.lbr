@@ -15961,6 +15961,77 @@
 <smd name="10" x="-5.08" y="5.15" dx="2" dy="2.9" layer="1"/>
 <text x="0" y="0" size="1.27" layer="25">&gt;NAME</text>
 </package>
+<package name="LED-SMD_4P-L1.6-W1.5_XL-1615RGBC-2812B-S">
+<wire x1="-0.1700" y1="-0.7600" x2="0.1700" y2="-0.7600" width="0.2500" layer="21"/>
+<wire x1="-0.1700" y1="0.7600" x2="0.1700" y2="0.7600" width="0.2500" layer="21"/>
+<wire x1="0.8000" y1="0.7500" x2="0.8000" y2="-0.7500" width="0.0500" layer="51"/>
+<wire x1="0.8000" y1="-0.7500" x2="-0.8000" y2="-0.7500" width="0.0500" layer="51"/>
+<wire x1="-0.8000" y1="-0.7500" x2="-0.8000" y2="0.7500" width="0.0500" layer="51"/>
+<wire x1="-0.8000" y1="0.7500" x2="0.8000" y2="0.7500" width="0.0500" layer="51"/>
+<circle x="-0.8000" y="-0.7500" radius="0.0300" width="0.06" layer="21"/>
+<polygon width="0.01" layer="21"><vertex x="0.1270" y="0.1270"/><vertex x="-0.1030" y="-0.0230"/><vertex x="0.1270" y="-0.1830"/><vertex x="0.1270" y="0.1270"/></polygon>
+<polygon width="0.01" layer="21"><vertex x="1.3205" y="0.1590"/><vertex x="1.2205" y="0.1590"/><vertex x="1.2205" y="0.7489"/><vertex x="1.3205" y="0.7489"/><vertex x="1.3205" y="0.1590"/></polygon>
+<polygon width="0.01" layer="21"><vertex x="0.9709" y="0.4075"/><vertex x="0.9709" y="0.5075"/><vertex x="1.5610" y="0.5075"/><vertex x="1.5610" y="0.4075"/><vertex x="0.9709" y="0.4075"/></polygon>
+<polygon width="0.01" layer="21"><vertex x="-1.7780" y="-0.5080"/><vertex x="-1.7780" y="-0.4080"/><vertex x="-1.1880" y="-0.4080"/><vertex x="-1.1880" y="-0.5080"/><vertex x="-1.7780" y="-0.5080"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="-0.4601" y="0.1999"/><vertex x="-0.7901" y="0.1999"/><vertex x="-0.7901" y="0.7499"/><vertex x="-0.4601" y="0.7499"/><vertex x="-0.4601" y="0.1999"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="-0.4601" y="-0.7499"/><vertex x="-0.7901" y="-0.7499"/><vertex x="-0.7901" y="-0.1999"/><vertex x="-0.4601" y="-0.1999"/><vertex x="-0.4601" y="-0.7499"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="0.4600" y="0.7499"/><vertex x="0.7900" y="0.7499"/><vertex x="0.7900" y="0.1999"/><vertex x="0.4600" y="0.1999"/><vertex x="0.4600" y="0.7499"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="0.4600" y="-0.1999"/><vertex x="0.7900" y="-0.1999"/><vertex x="0.7900" y="-0.7499"/><vertex x="0.4600" y="-0.7499"/><vertex x="0.4600" y="-0.1999"/></polygon>
+<smd name="4" x="-0.6300" y="0.4800" dx="0.4500" dy="0.6500" layer="1" rot="R180"/>
+<smd name="1" x="-0.6300" y="-0.4700" dx="0.4500" dy="0.6500" layer="1" rot="R180"/>
+<smd name="3" x="0.6300" y="0.4800" dx="0.4500" dy="0.6500" layer="1" rot="R180"/>
+<smd name="2" x="0.6300" y="-0.4700" dx="0.4500" dy="0.6500" layer="1" rot="R180"/>
+<text x="0" y="0" size="1.27" layer="25">&gt;NAME</text>
+</package>
+<package name="LED0805-R-RD">
+<wire x1="0.2000" y1="0.5000" x2="-0.2000" y2="0.1000" width="0.2500" layer="21"/>
+<wire x1="-0.2000" y1="0.1000" x2="-0.3000" y2="-0.0000" width="0.2500" layer="21"/>
+<wire x1="-0.3000" y1="-0.0000" x2="-0.2000" y2="-0.1000" width="0.2500" layer="21"/>
+<wire x1="-0.2000" y1="-0.1000" x2="0.2000" y2="-0.5000" width="0.2500" layer="21"/>
+<wire x1="0.2000" y1="0.5000" x2="0.2000" y2="-0.5000" width="0.2500" layer="21"/>
+<wire x1="0.4400" y1="-1.0200" x2="1.9900" y2="-1.0200" width="0.2500" layer="21"/>
+<wire x1="1.9900" y1="-1.0200" x2="1.9900" y2="1.0100" width="0.2500" layer="21"/>
+<wire x1="1.9900" y1="1.0100" x2="0.4400" y2="1.0100" width="0.2500" layer="21"/>
+<wire x1="-0.3400" y1="-1.0400" x2="-1.8200" y2="-1.0400" width="0.2500" layer="21"/>
+<wire x1="-1.8200" y1="-1.0400" x2="-2.2200" y2="-0.6400" width="0.2500" layer="21"/>
+<wire x1="-2.2200" y1="-0.6400" x2="-2.2200" y2="0.6300" width="0.2500" layer="21"/>
+<wire x1="-2.2200" y1="0.6300" x2="-1.8400" y2="1.0100" width="0.2500" layer="21"/>
+<wire x1="-1.8400" y1="1.0100" x2="-0.3200" y2="1.0100" width="0.2500" layer="21"/>
+<wire x1="-1.0000" y1="-0.6300" x2="-1.0000" y2="0.6200" width="0.0500" layer="51"/>
+<wire x1="-1.0000" y1="0.6200" x2="1.0000" y2="0.6200" width="0.0500" layer="51"/>
+<wire x1="1.0000" y1="0.6200" x2="1.0000" y2="-0.6300" width="0.0500" layer="51"/>
+<wire x1="1.0000" y1="-0.6300" x2="-1.0000" y2="-0.6300" width="0.0500" layer="51"/>
+<circle x="1.0000" y="0.6300" radius="0.0300" width="0.06" layer="21"/>
+<polygon width="0.01" layer="51"><vertex x="1.0000" y="-0.6250"/><vertex x="0.6000" y="-0.6250"/><vertex x="0.6000" y="0.6250"/><vertex x="1.0000" y="0.6250"/><vertex x="1.0000" y="-0.6250"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="-0.6000" y="-0.6250"/><vertex x="-1.0000" y="-0.6250"/><vertex x="-1.0000" y="0.6250"/><vertex x="-0.6000" y="0.6250"/><vertex x="-0.6000" y="-0.6250"/></polygon>
+<smd name="2" x="-1.0500" y="-0.0000" dx="1.0000" dy="1.4000" layer="1" rot="R180"/>
+<smd name="1" x="1.0500" y="-0.0000" dx="1.0000" dy="1.4000" layer="1" rot="R180"/>
+<text x="0" y="0" size="1.27" layer="25">&gt;NAME</text>
+</package>
+<package name="LED0805-RD">
+<wire x1="0.5000" y1="0.9500" x2="1.9800" y2="0.9600" width="0.2500" layer="21"/>
+<wire x1="0.6400" y1="-0.9400" x2="1.9800" y2="-0.9400" width="0.2500" layer="21"/>
+<wire x1="1.9800" y1="0.9600" x2="1.9800" y2="-0.9400" width="0.2500" layer="21"/>
+<wire x1="-1.7500" y1="-0.9500" x2="-1.7500" y2="-0.9500" width="0.2500" layer="21"/>
+<wire x1="-1.7500" y1="-0.9500" x2="-2.1000" y2="-0.6000" width="0.2500" layer="21"/>
+<wire x1="-1.7500" y1="0.9500" x2="-1.7500" y2="0.9500" width="0.2500" layer="21"/>
+<wire x1="-1.7500" y1="0.9500" x2="-2.1000" y2="0.6000" width="0.2500" layer="21"/>
+<wire x1="-0.5000" y1="0.9500" x2="-1.7500" y2="0.9500" width="0.2500" layer="21"/>
+<wire x1="-0.5000" y1="-0.9500" x2="-1.7500" y2="-0.9500" width="0.2500" layer="21"/>
+<wire x1="-2.1000" y1="0.6000" x2="-2.1000" y2="-0.6000" width="0.2500" layer="21"/>
+<wire x1="0.3000" y1="0.5000" x2="0.3000" y2="-0.5000" width="0.2500" layer="21"/>
+<wire x1="0.3000" y1="-0.0100" x2="-0.2000" y2="-0.0100" width="0.2500" layer="21"/>
+<wire x1="-1.0000" y1="-0.6200" x2="-1.0000" y2="0.6300" width="0.0500" layer="51"/>
+<wire x1="-1.0000" y1="0.6300" x2="1.0000" y2="0.6300" width="0.0500" layer="51"/>
+<wire x1="1.0000" y1="0.6300" x2="1.0000" y2="-0.6200" width="0.0500" layer="51"/>
+<wire x1="1.0000" y1="-0.6200" x2="-1.0000" y2="-0.6200" width="0.0500" layer="51"/>
+<circle x="-1.0000" y="-0.6200" radius="0.0300" width="0.06" layer="21"/>
+<polygon width="0.01" layer="51"><vertex x="1.0000" y="-0.6249"/><vertex x="0.6500" y="-0.6249"/><vertex x="0.6500" y="0.6251"/><vertex x="1.0000" y="0.6251"/><vertex x="1.0000" y="-0.6249"/></polygon>
+<polygon width="0.01" layer="51"><vertex x="-0.6500" y="-0.6249"/><vertex x="-1.0000" y="-0.6249"/><vertex x="-1.0000" y="0.6251"/><vertex x="-0.6500" y="0.6251"/><vertex x="-0.6500" y="-0.6249"/></polygon>
+<smd name="2" x="1.1000" y="0.0000" dx="1.0000" dy="1.2500" layer="1" rot="R180"/>
+<smd name="1" x="-1.1000" y="0.0000" dx="1.0000" dy="1.2500" layer="1" rot="R180"/>
+<text x="0" y="0" size="1.27" layer="25">&gt;NAME</text>
+</package>
 </packages>
 <symbols>
 <symbol name="AMS1117-3.3_LCSC">
@@ -18786,6 +18857,91 @@
 <pin name="1" x="5.08" y="-12.7" length="short" direction="pas" rot="R90"/>
 <text x="8.89" y="12.41" size="1.27" layer="95">&gt;NAME</text>
 <text x="8.89" y="14.41" size="1.27" layer="96">&gt;VALUE</text>
+</symbol>
+<symbol name="XL-1615RGBC-2812B-S_LCSC">
+<wire x1="-6.3500" y1="3.8100" x2="6.3500" y2="3.8100" width="0.2540" layer="94"/>
+<wire x1="6.3500" y1="3.8100" x2="6.3500" y2="-3.8100" width="0.2540" layer="94"/>
+<wire x1="6.3500" y1="-3.8100" x2="-6.3500" y2="-3.8100" width="0.2540" layer="94"/>
+<wire x1="-6.3500" y1="-3.8100" x2="-6.3500" y2="3.8100" width="0.2540" layer="94"/>
+<circle x="-5.0800" y="2.5400" radius="0.3800" width="0.2540" layer="94"/>
+<pin name="DO" x="-8.8900" y="1.2700" length="short" direction="io" rot="R0" visible="both"/>
+<pin name="DI" x="8.8900" y="-1.2700" length="short" direction="io" rot="R180" visible="both"/>
+<pin name="GND" x="-8.8900" y="-1.2700" length="short" direction="io" rot="R0" visible="both"/>
+<pin name="VDD" x="8.8900" y="1.2700" length="short" direction="io" rot="R180" visible="both"/>
+<text x="0" y="5.8100" size="1.27" layer="95">&gt;NAME</text>
+<text x="0" y="7.8100" size="1.27" layer="96">&gt;VALUE</text>
+</symbol>
+<symbol name="KT-0805G_LCSC">
+<wire x1="-4.0600" y1="2.0300" x2="-3.0500" y2="1.5200" width="0.2540" layer="94"/>
+<wire x1="-3.0500" y1="1.5200" x2="-3.5600" y2="1.0200" width="0.2540" layer="94"/>
+<wire x1="-3.5600" y1="1.0200" x2="-4.0600" y2="2.0300" width="0.2540" layer="94"/>
+<wire x1="-3.0500" y1="3.0500" x2="-2.0300" y2="2.5400" width="0.2540" layer="94"/>
+<wire x1="-2.0300" y1="2.5400" x2="-2.5400" y2="2.0300" width="0.2540" layer="94"/>
+<wire x1="-2.5400" y1="2.0300" x2="-3.0500" y2="3.0500" width="0.2540" layer="94"/>
+<wire x1="1.2700" y1="-2.7900" x2="-1.2700" y2="-1.2700" width="0.2540" layer="94"/>
+<wire x1="-1.2700" y1="-1.2700" x2="1.2700" y2="0.5100" width="0.2540" layer="94"/>
+<wire x1="1.2700" y1="0.5100" x2="1.2700" y2="-2.7900" width="0.2540" layer="94"/>
+<wire x1="-2.2900" y1="0.2500" x2="-4.0600" y2="2.0300" width="0.2540" layer="94"/>
+<wire x1="-1.2700" y1="1.2700" x2="-3.0500" y2="3.0500" width="0.2540" layer="94"/>
+<wire x1="-1.2700" y1="0.7600" x2="-1.2700" y2="-3.3000" width="0.2540" layer="94"/>
+<pin name="K" x="-5.0800" y="-1.2700" length="middle" direction="io" rot="R0" visible="both"/>
+<pin name="A" x="5.0800" y="-1.2700" length="middle" direction="io" rot="R180" visible="both"/>
+<text x="0" y="5.0500" size="1.27" layer="95">&gt;NAME</text>
+<text x="0" y="7.0500" size="1.27" layer="96">&gt;VALUE</text>
+</symbol>
+<symbol name="KT-0805Y_LCSC">
+<wire x1="-3.8100" y1="2.0300" x2="-2.7900" y2="1.5200" width="0.2540" layer="94"/>
+<wire x1="-2.7900" y1="1.5200" x2="-3.3000" y2="1.0200" width="0.2540" layer="94"/>
+<wire x1="-3.3000" y1="1.0200" x2="-3.8100" y2="2.0300" width="0.2540" layer="94"/>
+<wire x1="-2.7900" y1="3.0500" x2="-1.7800" y2="2.5400" width="0.2540" layer="94"/>
+<wire x1="-1.7800" y1="2.5400" x2="-2.2900" y2="2.0300" width="0.2540" layer="94"/>
+<wire x1="-2.2900" y1="2.0300" x2="-2.7900" y2="3.0500" width="0.2540" layer="94"/>
+<wire x1="1.2700" y1="-2.7900" x2="-1.2700" y2="-1.2700" width="0.2540" layer="94"/>
+<wire x1="-1.2700" y1="-1.2700" x2="1.2700" y2="0.5100" width="0.2540" layer="94"/>
+<wire x1="1.2700" y1="0.5100" x2="1.2700" y2="-2.7900" width="0.2540" layer="94"/>
+<wire x1="-2.0300" y1="0.2500" x2="-3.8100" y2="2.0300" width="0.2540" layer="94"/>
+<wire x1="-1.0200" y1="1.2700" x2="-2.7900" y2="3.0500" width="0.2540" layer="94"/>
+<wire x1="-1.2700" y1="0.7600" x2="-1.2700" y2="-3.3000" width="0.2540" layer="94"/>
+<pin name="-" x="-5.0800" y="-1.2700" length="middle" direction="io" rot="R0" visible="both"/>
+<pin name="+" x="5.0800" y="-1.2700" length="middle" direction="io" rot="R180" visible="both"/>
+<text x="0" y="5.0500" size="1.27" layer="95">&gt;NAME</text>
+<text x="0" y="7.0500" size="1.27" layer="96">&gt;VALUE</text>
+</symbol>
+<symbol name="KT-0805W_LCSC">
+<wire x1="-3.8100" y1="2.0300" x2="-2.7900" y2="1.5200" width="0.2540" layer="94"/>
+<wire x1="-2.7900" y1="1.5200" x2="-3.3000" y2="1.0200" width="0.2540" layer="94"/>
+<wire x1="-3.3000" y1="1.0200" x2="-3.8100" y2="2.0300" width="0.2540" layer="94"/>
+<wire x1="-2.7900" y1="3.0500" x2="-1.7800" y2="2.5400" width="0.2540" layer="94"/>
+<wire x1="-1.7800" y1="2.5400" x2="-2.2900" y2="2.0300" width="0.2540" layer="94"/>
+<wire x1="-2.2900" y1="2.0300" x2="-2.7900" y2="3.0500" width="0.2540" layer="94"/>
+<wire x1="1.2700" y1="-2.7900" x2="-1.2700" y2="-1.2700" width="0.2540" layer="94"/>
+<wire x1="-1.2700" y1="-1.2700" x2="1.2700" y2="0.5100" width="0.2540" layer="94"/>
+<wire x1="1.2700" y1="0.5100" x2="1.2700" y2="-2.7900" width="0.2540" layer="94"/>
+<wire x1="-2.0300" y1="0.2500" x2="-3.8100" y2="2.0300" width="0.2540" layer="94"/>
+<wire x1="-1.0200" y1="1.2700" x2="-2.7900" y2="3.0500" width="0.2540" layer="94"/>
+<wire x1="-1.2700" y1="0.7600" x2="-1.2700" y2="-3.3000" width="0.2540" layer="94"/>
+<pin name="K" x="-5.0800" y="-1.2700" length="middle" direction="io" rot="R0" visible="both"/>
+<pin name="A" x="5.0800" y="-1.2700" length="middle" direction="io" rot="R180" visible="both"/>
+<text x="0" y="5.0500" size="1.27" layer="95">&gt;NAME</text>
+<text x="0" y="7.0500" size="1.27" layer="96">&gt;VALUE</text>
+</symbol>
+<symbol name="NCD0805R1_LCSC">
+<wire x1="-3.8100" y1="2.0300" x2="-2.7900" y2="1.5200" width="0.2540" layer="94"/>
+<wire x1="-2.7900" y1="1.5200" x2="-3.3000" y2="1.0200" width="0.2540" layer="94"/>
+<wire x1="-3.3000" y1="1.0200" x2="-3.8100" y2="2.0300" width="0.2540" layer="94"/>
+<wire x1="-2.7900" y1="3.0500" x2="-1.7800" y2="2.5400" width="0.2540" layer="94"/>
+<wire x1="-1.7800" y1="2.5400" x2="-2.2900" y2="2.0300" width="0.2540" layer="94"/>
+<wire x1="-2.2900" y1="2.0300" x2="-2.7900" y2="3.0500" width="0.2540" layer="94"/>
+<wire x1="1.2700" y1="-2.7900" x2="-1.2700" y2="-1.2700" width="0.2540" layer="94"/>
+<wire x1="-1.2700" y1="-1.2700" x2="1.2700" y2="0.5100" width="0.2540" layer="94"/>
+<wire x1="1.2700" y1="0.5100" x2="1.2700" y2="-2.7900" width="0.2540" layer="94"/>
+<wire x1="-2.0300" y1="0.2500" x2="-3.8100" y2="2.0300" width="0.2540" layer="94"/>
+<wire x1="-1.0200" y1="1.2700" x2="-2.7900" y2="3.0500" width="0.2540" layer="94"/>
+<wire x1="-1.2700" y1="0.7600" x2="-1.2700" y2="-3.3000" width="0.2540" layer="94"/>
+<pin name="+" x="5.0800" y="-1.2700" length="middle" direction="io" rot="R180" visible="both"/>
+<pin name="-" x="-5.0800" y="-1.2700" length="middle" direction="io" rot="R0" visible="both"/>
+<text x="0" y="5.0500" size="1.27" layer="95">&gt;NAME</text>
+<text x="0" y="7.0500" size="1.27" layer="96">&gt;VALUE</text>
 </symbol>
 </symbols>
 <devicesets>
@@ -24003,6 +24159,212 @@
 <attribute name="PRICING_1000" value="$0.5319/unit @ 1000" constant="no"/>
 <attribute name="PRICING_50" value="$0.7285/unit @ 50" constant="no"/>
 <attribute name="WIDTH" value="10mm" constant="no"/>
+</technology>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="XL-1615RGBC-2812B-S_LCSC" prefix="U">
+<description>&lt;b&gt;Description:&lt;/b&gt; SMD-4P,1.6x1.5mm LED Addressable, Specialty RoHS&lt;br/&gt;&lt;b&gt;Manufacturer:&lt;/b&gt; XINGLIGHT&lt;br/&gt;&lt;b&gt;MPN:&lt;/b&gt; XL-1615RGBC-2812B-S&lt;br/&gt;&lt;b&gt;LCSC Part:&lt;/b&gt; C41413180&lt;br/&gt;&lt;b&gt;Category:&lt;/b&gt; LED Addressable, Specialty&lt;br/&gt;&lt;b&gt;Datasheet:&lt;/b&gt; https://datasheet.lcsc.com/datasheet/pdf/33ec330d4a68d3e41e88e814483744f8.pdf?productCode=C41413180</description>
+<gates>
+<gate name="G$1" symbol="XL-1615RGBC-2812B-S_LCSC" x="0" y="0"/>
+</gates>
+<devices>
+<device name="" package="LED-SMD_4P-L1.6-W1.5_XL-1615RGBC-2812B-S">
+<connects>
+<connect gate="G$1" pin="DO" pad="4"/>
+<connect gate="G$1" pin="DI" pad="2"/>
+<connect gate="G$1" pin="GND" pad="1"/>
+<connect gate="G$1" pin="VDD" pad="3"/>
+</connects>
+<technologies>
+<technology name="">
+<attribute name="LCSC_PART" value="C41413180" constant="no"/>
+<attribute name="MPN" value="XL-1615RGBC-2812B-S" constant="no"/>
+<attribute name="PARTNO" value="XL-1615RGBC-2812B-S" constant="no"/>
+<attribute name="MANUFACTURER" value="XINGLIGHT" constant="no"/>
+<attribute name="DESCRIPTION" value="SMD-4P,1.6x1.5mm LED Addressable, Specialty RoHS" constant="no"/>
+<attribute name="CATEGORY" value="LED Addressable, Specialty" constant="no"/>
+<attribute name="DATASHEET" value="https://datasheet.lcsc.com/datasheet/pdf/33ec330d4a68d3e41e88e814483744f8.pdf?productCode=C41413180" constant="no"/>
+<attribute name="PRICING_50" value="$0.0334/unit @ 50" constant="no"/>
+<attribute name="PRICING_1000" value="$0.0246/unit @ 1000" constant="no"/>
+<attribute name="LCSC_STOCK" value="168500" constant="no"/>
+<attribute name="FIXED_FREQUENCY_PWM_MODE" value="4.5kHz" constant="no"/>
+<attribute name="DATA_TRANSMISSION_RATE" value="800Kbit/s" constant="no"/>
+<attribute name="VIEWING_ANGLE" value="120°" constant="no"/>
+<attribute name="ESD_WITHSTAND_VOLTAGE" value="3000V" constant="no"/>
+<attribute name="LENS_COLOR" value="Water Clear" constant="no"/>
+<attribute name="LAMP_HOLDER_TYPE" value="矩形灯头" constant="no"/>
+<attribute name="INSTALLATION_METHOD" value="Top-mount" constant="no"/>
+<attribute name="OPERATING_TEMPERATURE" value="-40℃~+85℃" constant="no"/>
+<attribute name="LENGTH" value="1.6mm" constant="no"/>
+<attribute name="WIDTH" value="1.5mm" constant="no"/>
+<attribute name="HEIGHT" value="0.6mm" constant="no"/>
+<attribute name="DOMINANT_WAVELENGTH_R" value="620nm~630nm" constant="no"/>
+<attribute name="DOMINANT_WAVELENGTH_G" value="520nm~530nm" constant="no"/>
+<attribute name="DOMINANT_WAVELENGTH_B" value="460nm~475nm" constant="no"/>
+<attribute name="PEAK_WAVELENGTH_R" value="625nm" constant="no"/>
+<attribute name="LUMINOUS_INTENSITY_G" value="280mcd" constant="no"/>
+<attribute name="LUMINOUS_INTENSITY_B" value="60mcd" constant="no"/>
+<attribute name="PEAK_WAVELENGTH_B" value="470nm" constant="no"/>
+<attribute name="LUMINOUS_INTENSITY_R" value="80mcd" constant="no"/>
+<attribute name="PEAK_WAVELENGTH_G" value="525nm" constant="no"/>
+</technology>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="KT-0805G_LCSC" prefix="U">
+<description>&lt;b&gt;Description:&lt;/b&gt; Emerald Green 525nm LED Indication - Discrete 2.6V~3.1V 0805&lt;br/&gt;&lt;b&gt;Manufacturer:&lt;/b&gt; Hubei KENTO Elec&lt;br/&gt;&lt;b&gt;MPN:&lt;/b&gt; KT-0805G&lt;br/&gt;&lt;b&gt;LCSC Part:&lt;/b&gt; C2297&lt;br/&gt;&lt;b&gt;Category:&lt;/b&gt; LED Indication - Discrete&lt;br/&gt;&lt;b&gt;Datasheet:&lt;/b&gt; https://datasheet.lcsc.com/datasheet/pdf/de342fde3322df0797012cd7a04e2194.pdf?productCode=C2297</description>
+<gates>
+<gate name="G$1" symbol="KT-0805G_LCSC" x="0" y="0"/>
+</gates>
+<devices>
+<device name="" package="LED0805-R-RD">
+<connects>
+<connect gate="G$1" pin="K" pad="2"/>
+<connect gate="G$1" pin="A" pad="1"/>
+</connects>
+<technologies>
+<technology name="">
+<attribute name="LCSC_PART" value="C2297" constant="no"/>
+<attribute name="MPN" value="KT-0805G" constant="no"/>
+<attribute name="PARTNO" value="KT-0805G" constant="no"/>
+<attribute name="MANUFACTURER" value="Hubei KENTO Elec" constant="no"/>
+<attribute name="DESCRIPTION" value="Emerald Green 525nm LED Indication - Discrete 2.6V~3.1V 0805" constant="no"/>
+<attribute name="CATEGORY" value="LED Indication - Discrete" constant="no"/>
+<attribute name="DATASHEET" value="https://datasheet.lcsc.com/datasheet/pdf/de342fde3322df0797012cd7a04e2194.pdf?productCode=C2297" constant="no"/>
+<attribute name="PRICING_50" value="$0.0166/unit @ 50" constant="no"/>
+<attribute name="PRICING_1000" value="$0.0129/unit @ 1000" constant="no"/>
+<attribute name="LCSC_STOCK" value="2310200" constant="no"/>
+<attribute name="LAMP_HOLDER_TYPE" value="2mm x 1.25mm square LED" constant="no"/>
+<attribute name="VIEWING_ANGLE" value="120°" constant="no"/>
+<attribute name="DIODE_CONFIGURATION" value="Discrete Diode" constant="no"/>
+<attribute name="PEAK_WAVELENGTH" value="525nm" constant="no"/>
+<attribute name="VOLTAGE_FORWARD_VF" value="2.6V~3.1V" constant="no"/>
+<attribute name="ILLUMINATION_COLOR" value="Emerald Green" constant="no"/>
+<attribute name="OPERATING_TEMPERATURE" value="-40℃~+85℃" constant="no"/>
+<attribute name="LENS_COLOR" value="Water Clear" constant="no"/>
+<attribute name="WAVELENGTH" value="513nm~528nm" constant="no"/>
+<attribute name="FORWARD_CURRENT" value="5mA" constant="no"/>
+<attribute name="LUMINOUS_INTENSITY" value="430mcd" constant="no"/>
+</technology>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="KT-0805Y_LCSC" prefix="U">
+<description>&lt;b&gt;Description:&lt;/b&gt; Yellow 596nm LED Indication - Discrete 1.8V~2.4V 0805&lt;br/&gt;&lt;b&gt;Manufacturer:&lt;/b&gt; Hubei KENTO Elec&lt;br/&gt;&lt;b&gt;MPN:&lt;/b&gt; KT-0805Y&lt;br/&gt;&lt;b&gt;LCSC Part:&lt;/b&gt; C2296&lt;br/&gt;&lt;b&gt;Category:&lt;/b&gt; LED Indication - Discrete&lt;br/&gt;&lt;b&gt;Datasheet:&lt;/b&gt; https://datasheet.lcsc.com/datasheet/pdf/3f6a14f9ea2fc39f6e05d2ab0fa53e2b.pdf?productCode=C2296</description>
+<gates>
+<gate name="G$1" symbol="KT-0805Y_LCSC" x="0" y="0"/>
+</gates>
+<devices>
+<device name="" package="LED0805-R-RD">
+<connects>
+<connect gate="G$1" pin="-" pad="2"/>
+<connect gate="G$1" pin="+" pad="1"/>
+</connects>
+<technologies>
+<technology name="">
+<attribute name="LCSC_PART" value="C2296" constant="no"/>
+<attribute name="MPN" value="KT-0805Y" constant="no"/>
+<attribute name="PARTNO" value="KT-0805Y" constant="no"/>
+<attribute name="MANUFACTURER" value="Hubei KENTO Elec" constant="no"/>
+<attribute name="DESCRIPTION" value="Yellow 596nm LED Indication - Discrete 1.8V~2.4V 0805" constant="no"/>
+<attribute name="CATEGORY" value="LED Indication - Discrete" constant="no"/>
+<attribute name="DATASHEET" value="https://datasheet.lcsc.com/datasheet/pdf/3f6a14f9ea2fc39f6e05d2ab0fa53e2b.pdf?productCode=C2296" constant="no"/>
+<attribute name="PRICING_50" value="$0.0125/unit @ 50" constant="no"/>
+<attribute name="PRICING_1000" value="$0.0098/unit @ 1000" constant="no"/>
+<attribute name="LCSC_STOCK" value="467150" constant="no"/>
+<attribute name="VIEWING_ANGLE" value="120°" constant="no"/>
+<attribute name="DIODE_CONFIGURATION" value="Discrete Diode" constant="no"/>
+<attribute name="PEAK_WAVELENGTH" value="596nm" constant="no"/>
+<attribute name="VOLTAGE_FORWARD_VF" value="1.8V~2.4V" constant="no"/>
+<attribute name="ILLUMINATION_COLOR" value="Yellow" constant="no"/>
+<attribute name="OPERATING_TEMPERATURE" value="-40℃~+85℃" constant="no"/>
+<attribute name="LENS_COLOR" value="Water Clear" constant="no"/>
+<attribute name="WAVELENGTH" value="584nm~594nm" constant="no"/>
+<attribute name="LUMINOUS_INTENSITY" value="175mcd" constant="no"/>
+</technology>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="KT-0805W_LCSC" prefix="U">
+<description>&lt;b&gt;Description:&lt;/b&gt; White LED Indication - Discrete 2.6V~3.2V 0805&lt;br/&gt;&lt;b&gt;Manufacturer:&lt;/b&gt; Hubei KENTO Elec&lt;br/&gt;&lt;b&gt;MPN:&lt;/b&gt; KT-0805W&lt;br/&gt;&lt;b&gt;LCSC Part:&lt;/b&gt; C34499&lt;br/&gt;&lt;b&gt;Category:&lt;/b&gt; LED Indication - Discrete&lt;br/&gt;&lt;b&gt;Datasheet:&lt;/b&gt; https://datasheet.lcsc.com/datasheet/pdf/48953f05e6e6e0a517af2e319c9c297c.pdf?productCode=C34499</description>
+<gates>
+<gate name="G$1" symbol="KT-0805W_LCSC" x="0" y="0"/>
+</gates>
+<devices>
+<device name="" package="LED0805-R-RD">
+<connects>
+<connect gate="G$1" pin="K" pad="2"/>
+<connect gate="G$1" pin="A" pad="1"/>
+</connects>
+<technologies>
+<technology name="">
+<attribute name="LCSC_PART" value="C34499" constant="no"/>
+<attribute name="MPN" value="KT-0805W" constant="no"/>
+<attribute name="PARTNO" value="KT-0805W" constant="no"/>
+<attribute name="MANUFACTURER" value="Hubei KENTO Elec" constant="no"/>
+<attribute name="DESCRIPTION" value="White LED Indication - Discrete 2.6V~3.2V 0805" constant="no"/>
+<attribute name="CATEGORY" value="LED Indication - Discrete" constant="no"/>
+<attribute name="DATASHEET" value="https://datasheet.lcsc.com/datasheet/pdf/48953f05e6e6e0a517af2e319c9c297c.pdf?productCode=C34499" constant="no"/>
+<attribute name="PRICING_50" value="$0.0199/unit @ 50" constant="no"/>
+<attribute name="PRICING_1000" value="$0.0158/unit @ 1000" constant="no"/>
+<attribute name="LCSC_STOCK" value="284600" constant="no"/>
+<attribute name="LAMP_HOLDER_TYPE" value="2mm x 1.25mm square LED" constant="no"/>
+<attribute name="VIEWING_ANGLE" value="120°" constant="no"/>
+<attribute name="DIODE_CONFIGURATION" value="Discrete Diode" constant="no"/>
+<attribute name="VOLTAGE_FORWARD_VF" value="2.6V~3.2V" constant="no"/>
+<attribute name="ILLUMINATION_COLOR" value="White" constant="no"/>
+<attribute name="OPERATING_TEMPERATURE" value="-30℃~+85℃" constant="no"/>
+<attribute name="LENS_COLOR" value="Yellow Lens" constant="no"/>
+<attribute name="INSTALLATION_METHOD" value="Top-mount" constant="no"/>
+<attribute name="FORWARD_CURRENT" value="25mA" constant="no"/>
+<attribute name="COLOR_TEMPERATURE" value="13172K~100000K" constant="no"/>
+<attribute name="LUMINOUS_INTENSITY" value="350mcd" constant="no"/>
+</technology>
+</technologies>
+</device>
+</devices>
+</deviceset>
+<deviceset name="NCD0805R1_LCSC" prefix="U">
+<description>&lt;b&gt;Description:&lt;/b&gt; Red 630nm LED Indication - Discrete 1.6V~2.6V 0805&lt;br/&gt;&lt;b&gt;Manufacturer:&lt;/b&gt; NATIONSTAR&lt;br/&gt;&lt;b&gt;MPN:&lt;/b&gt; NCD0805R1&lt;br/&gt;&lt;b&gt;LCSC Part:&lt;/b&gt; C84256&lt;br/&gt;&lt;b&gt;Category:&lt;/b&gt; LED Indication - Discrete&lt;br/&gt;&lt;b&gt;Datasheet:&lt;/b&gt; https://datasheet.lcsc.com/datasheet/pdf/e3e35db60c068efe42b02d21fe498cf3.pdf?productCode=C84256</description>
+<gates>
+<gate name="G$1" symbol="NCD0805R1_LCSC" x="0" y="0"/>
+</gates>
+<devices>
+<device name="" package="LED0805-RD">
+<connects>
+<connect gate="G$1" pin="+" pad="2"/>
+<connect gate="G$1" pin="-" pad="1"/>
+</connects>
+<technologies>
+<technology name="">
+<attribute name="LCSC_PART" value="C84256" constant="no"/>
+<attribute name="MPN" value="NCD0805R1" constant="no"/>
+<attribute name="PARTNO" value="NCD0805R1" constant="no"/>
+<attribute name="MANUFACTURER" value="NATIONSTAR" constant="no"/>
+<attribute name="DESCRIPTION" value="Red 630nm LED Indication - Discrete 1.6V~2.6V 0805" constant="no"/>
+<attribute name="CATEGORY" value="LED Indication - Discrete" constant="no"/>
+<attribute name="DATASHEET" value="https://datasheet.lcsc.com/datasheet/pdf/e3e35db60c068efe42b02d21fe498cf3.pdf?productCode=C84256" constant="no"/>
+<attribute name="PRICING_50" value="$0.0135/unit @ 50" constant="no"/>
+<attribute name="PRICING_1000" value="$0.0106/unit @ 1000" constant="no"/>
+<attribute name="LCSC_STOCK" value="65350" constant="no"/>
+<attribute name="LAMP_HOLDER_TYPE" value="1.2mm square LED" constant="no"/>
+<attribute name="DIODE_CONFIGURATION" value="Discrete Diode" constant="no"/>
+<attribute name="VIEWING_ANGLE" value="130°" constant="no"/>
+<attribute name="VOLTAGE_FORWARD_VF" value="1.6V~2.6V" constant="no"/>
+<attribute name="PEAK_WAVELENGTH" value="630nm" constant="no"/>
+<attribute name="OPERATING_TEMPERATURE" value="-30℃~+85℃" constant="no"/>
+<attribute name="ILLUMINATION_COLOR" value="Red" constant="no"/>
+<attribute name="LENS_COLOR" value="Water Clear" constant="no"/>
+<attribute name="INSTALLATION_METHOD" value="Top-mount" constant="no"/>
+<attribute name="WAVELENGTH" value="615nm~630nm" constant="no"/>
+<attribute name="FORWARD_CURRENT" value="25mA" constant="no"/>
+<attribute name="HALF_WAVE_WIDTH" value="15nm" constant="no"/>
+<attribute name="LUMINOUS_INTENSITY" value="195mcd" constant="no"/>
 </technology>
 </technologies>
 </device>
